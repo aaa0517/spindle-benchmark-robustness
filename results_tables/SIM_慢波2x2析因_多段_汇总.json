@@ -1,0 +1,344 @@
+{
+ "real_order": [
+  "SUMO",
+  "Spindler",
+  "OpenSpindleNet",
+  "YASA"
+ ],
+ "tie": 0.005,
+ "summary": {
+  "patient1 t16671": {
+   "real_sw_per_min": 0.2,
+   "delta": {
+    "P1 密度生理/幅度原样": {
+     "YASA": 0.0,
+     "Spindler": 0.031132518796992414,
+     "SUMO": 0.0088167871627578,
+     "OpenSpindleNet": 0.029957706766917225
+    },
+    "P2 密度生理/幅度生理": {
+     "YASA": 0.0,
+     "Spindler": -0.0059477050836045375,
+     "SUMO": 0.0,
+     "OpenSpindleNet": 0.005809979494189821
+    },
+    "P3 密度原样/幅度生理": {
+     "YASA": -0.31648983995684227,
+     "Spindler": 0.14640374521208677,
+     "SUMO": -0.23003398470688197,
+     "OpenSpindleNet": 0.020484281570066876
+    },
+    "D 密度原样/幅度原样（1×）": {
+     "YASA": -0.6389845094664371,
+     "Spindler": 0.0073553448839488444,
+     "SUMO": -0.5287823378030612,
+     "OpenSpindleNet": -0.026759812918122128
+    }
+   },
+   "rank": {
+    "0 无慢波（基线）": [
+     "SUMO",
+     "Spindler",
+     "OpenSpindleNet",
+     "YASA"
+    ],
+    "P1 密度生理/幅度原样": [
+     "SUMO",
+     "Spindler",
+     "OpenSpindleNet",
+     "YASA"
+    ],
+    "P2 密度生理/幅度生理": [
+     "SUMO",
+     "Spindler",
+     "OpenSpindleNet",
+     "YASA"
+    ],
+    "P3 密度原样/幅度生理": [
+     "Spindler",
+     "OpenSpindleNet",
+     "SUMO",
+     "YASA"
+    ],
+    "D 密度原样/幅度原样（1×）": [
+     "Spindler",
+     "OpenSpindleNet",
+     "SUMO",
+     "YASA"
+    ]
+   },
+   "rank_key": {
+    "0 无慢波（基线）": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B5_OSPN",
+     "B1_YASA"
+    ],
+    "P1 密度生理/幅度原样": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B5_OSPN",
+     "B1_YASA"
+    ],
+    "P2 密度生理/幅度生理": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B5_OSPN",
+     "B1_YASA"
+    ],
+    "P3 密度原样/幅度生理": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "D 密度原样/幅度原样（1×）": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ]
+   },
+   "rank_tied_P2": {
+    "YASA": 4,
+    "Spindler": 2,
+    "SUMO": 1,
+    "OpenSpindleNet": 3
+   },
+   "rank_tied_base": {
+    "YASA": 4,
+    "Spindler": 2,
+    "SUMO": 1,
+    "OpenSpindleNet": 3
+   },
+   "strict_same_as_base_P2": true,
+   "tied_same_as_base_P2": true,
+   "same_as_base_P2": true,
+   "same_as_real_P2": true,
+   "base_same_as_real": true,
+   "max_abs_delta_P2": 0.0059477050836045375
+  },
+  "patient6 t6000": {
+   "real_sw_per_min": 1.4,
+   "delta": {
+    "P1 密度生理/幅度原样": {
+     "YASA": 0.0,
+     "Spindler": 0.027874564459930307,
+     "SUMO": 0.0,
+     "OpenSpindleNet": 0.017683465959328015
+    },
+    "P2 密度生理/幅度生理": {
+     "YASA": 0.0,
+     "Spindler": 0.006797281087564944,
+     "SUMO": 0.0,
+     "OpenSpindleNet": 0.006950013365410346
+    },
+    "P3 密度原样/幅度生理": {
+     "YASA": -0.24985883681535853,
+     "Spindler": 0.07982261640798205,
+     "SUMO": -0.17727272727272725,
+     "OpenSpindleNet": 0.13611180021500047
+    },
+    "D 密度原样/幅度原样（1×）": {
+     "YASA": -0.47858533419857235,
+     "Spindler": 0.03611632270168841,
+     "SUMO": -0.29805924412665996,
+     "OpenSpindleNet": 0.19262143121987396
+    }
+   },
+   "rank": {
+    "0 无慢波（基线）": [
+     "SUMO",
+     "Spindler",
+     "YASA",
+     "OpenSpindleNet"
+    ],
+    "P1 密度生理/幅度原样": [
+     "SUMO",
+     "Spindler",
+     "YASA",
+     "OpenSpindleNet"
+    ],
+    "P2 密度生理/幅度生理": [
+     "SUMO",
+     "Spindler",
+     "YASA",
+     "OpenSpindleNet"
+    ],
+    "P3 密度原样/幅度生理": [
+     "Spindler",
+     "SUMO",
+     "OpenSpindleNet",
+     "YASA"
+    ],
+    "D 密度原样/幅度原样（1×）": [
+     "Spindler",
+     "OpenSpindleNet",
+     "SUMO",
+     "YASA"
+    ]
+   },
+   "rank_key": {
+    "0 无慢波（基线）": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B1_YASA",
+     "B5_OSPN"
+    ],
+    "P1 密度生理/幅度原样": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B1_YASA",
+     "B5_OSPN"
+    ],
+    "P2 密度生理/幅度生理": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B1_YASA",
+     "B5_OSPN"
+    ],
+    "P3 密度原样/幅度生理": [
+     "B2_Spindler",
+     "B4_SUMO",
+     "B5_OSPN",
+     "B1_YASA"
+    ],
+    "D 密度原样/幅度原样（1×）": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ]
+   },
+   "rank_tied_P2": {
+    "YASA": 3,
+    "Spindler": 2,
+    "SUMO": 1,
+    "OpenSpindleNet": 4
+   },
+   "rank_tied_base": {
+    "YASA": 3,
+    "Spindler": 2,
+    "SUMO": 1,
+    "OpenSpindleNet": 4
+   },
+   "strict_same_as_base_P2": true,
+   "tied_same_as_base_P2": true,
+   "same_as_base_P2": true,
+   "same_as_real_P2": false,
+   "base_same_as_real": false,
+   "max_abs_delta_P2": 0.006950013365410346
+  },
+  "patient6 t16240": {
+   "real_sw_per_min": 0.27,
+   "delta": {
+    "P1 密度生理/幅度原样": {
+     "YASA": 0.0,
+     "Spindler": 0.03610631303281897,
+     "SUMO": -0.01024258760107799,
+     "OpenSpindleNet": 0.021337397599542895
+    },
+    "P2 密度生理/幅度生理": {
+     "YASA": 0.0,
+     "Spindler": 0.011678832116788329,
+     "SUMO": 0.0,
+     "OpenSpindleNet": 0.008939102365137508
+    },
+    "P3 密度原样/幅度生理": {
+     "YASA": -0.12179487179487175,
+     "Spindler": 0.1125797330176892,
+     "SUMO": -0.26570477247502766,
+     "OpenSpindleNet": 0.17110579698194106
+    },
+    "D 密度原样/幅度原样（1×）": {
+     "YASA": -0.2923076923076923,
+     "Spindler": -0.014127619496114852,
+     "SUMO": -0.3319357092941998,
+     "OpenSpindleNet": 0.25222195532068237
+    }
+   },
+   "rank": {
+    "0 无慢波（基线）": [
+     "SUMO",
+     "Spindler",
+     "YASA",
+     "OpenSpindleNet"
+    ],
+    "P1 密度生理/幅度原样": [
+     "SUMO",
+     "Spindler",
+     "OpenSpindleNet",
+     "YASA"
+    ],
+    "P2 密度生理/幅度生理": [
+     "SUMO",
+     "Spindler",
+     "OpenSpindleNet",
+     "YASA"
+    ],
+    "P3 密度原样/幅度生理": [
+     "Spindler",
+     "OpenSpindleNet",
+     "SUMO",
+     "YASA"
+    ],
+    "D 密度原样/幅度原样（1×）": [
+     "OpenSpindleNet",
+     "Spindler",
+     "SUMO",
+     "YASA"
+    ]
+   },
+   "rank_key": {
+    "0 无慢波（基线）": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B1_YASA",
+     "B5_OSPN"
+    ],
+    "P1 密度生理/幅度原样": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B5_OSPN",
+     "B1_YASA"
+    ],
+    "P2 密度生理/幅度生理": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B5_OSPN",
+     "B1_YASA"
+    ],
+    "P3 密度原样/幅度生理": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "D 密度原样/幅度原样（1×）": [
+     "B5_OSPN",
+     "B2_Spindler",
+     "B4_SUMO",
+     "B1_YASA"
+    ]
+   },
+   "rank_tied_P2": {
+    "YASA": 3,
+    "Spindler": 2,
+    "SUMO": 1,
+    "OpenSpindleNet": 3
+   },
+   "rank_tied_base": {
+    "YASA": 3,
+    "Spindler": 2,
+    "SUMO": 1,
+    "OpenSpindleNet": 4
+   },
+   "strict_same_as_base_P2": false,
+   "tied_same_as_base_P2": false,
+   "same_as_base_P2": false,
+   "same_as_real_P2": true,
+   "base_same_as_real": false,
+   "max_abs_delta_P2": 0.011678832116788329
+  }
+ }
+}

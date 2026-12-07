@@ -1,0 +1,107 @@
+{
+ "assets": {
+  "annotations_dir": "D:\\1-学习（专业）\\刘珊（论文，机器学习项目）\\脑电分析\\N2算法横评_文献集\\论文一_工作区\\01_数据集\\MASS_SS2\\Annotations",
+  "annotations_present": true,
+  "n_spindle_ann": 34,
+  "psg_dir": "D:\\1-学习（专业）\\刘珊（论文，机器学习项目）\\脑电分析\\N2算法横评_文献集\\论文一_工作区\\01_数据集\\mass_ss2_psg",
+  "psg_files": 0,
+  "ready": false
+ },
+ "gate_B_alt": {
+  "median_rho_det": 0.6152045091691734,
+  "verdict": "HOLD",
+  "reason": "部分一致，需 MASS-SS2 19 人复核后才能定",
+  "n_subject": 8,
+  "caveat": "n=8，仅方向指示；MASS-SS2 到位后须重跑"
+ },
+ "f1_matrix": [
+  {
+   "excerpt": "1",
+   "B1_YASA_f1": 0.4638,
+   "B1_YASA_det": 17,
+   "B2_Spindler_f1": 0.597222,
+   "B2_Spindler_det": 92,
+   "B4_SUMO_f1": 0.765957,
+   "B4_SUMO_det": 42,
+   "B5_OSPN_f1": 0.579414,
+   "B5_OSPN_det": 123
+  },
+  {
+   "excerpt": "2",
+   "B1_YASA_f1": 0.4878,
+   "B1_YASA_det": 22,
+   "B2_Spindler_f1": 0.629834,
+   "B2_Spindler_det": 121,
+   "B4_SUMO_f1": 0.702128,
+   "B4_SUMO_det": 34,
+   "B5_OSPN_f1": 0.637178,
+   "B5_OSPN_det": 121
+  },
+  {
+   "excerpt": "3",
+   "B1_YASA_f1": 0.6667,
+   "B1_YASA_det": 7,
+   "B2_Spindler_f1": 0.238095,
+   "B2_Spindler_det": 37,
+   "B4_SUMO_f1": 0.5,
+   "B4_SUMO_det": 11,
+   "B5_OSPN_f1": 0.108696,
+   "B5_OSPN_det": 87
+  },
+  {
+   "excerpt": "4",
+   "B1_YASA_f1": 0.1277,
+   "B1_YASA_det": 3,
+   "B2_Spindler_f1": 0.078431,
+   "B2_Spindler_det": 7,
+   "B4_SUMO_f1": 0.567132,
+   "B4_SUMO_det": 71,
+   "B5_OSPN_f1": 0.487413,
+   "B5_OSPN_det": 111
+  },
+  {
+   "excerpt": "5",
+   "B1_YASA_f1": 0.303,
+   "B1_YASA_det": 10,
+   "B2_Spindler_f1": 0.627451,
+   "B2_Spindler_det": 46,
+   "B4_SUMO_f1": 0.606742,
+   "B4_SUMO_det": 33,
+   "B5_OSPN_f1": 0.600816,
+   "B5_OSPN_det": 116
+  },
+  {
+   "excerpt": "6",
+   "B1_YASA_f1": 0.2857,
+   "B1_YASA_det": 12,
+   "B2_Spindler_f1": 0.783771,
+   "B2_Spindler_det": 57,
+   "B4_SUMO_f1": 0.582524,
+   "B4_SUMO_det": 31,
+   "B5_OSPN_f1": 0.670659,
+   "B5_OSPN_det": 117
+  },
+  {
+   "excerpt": "7",
+   "B1_YASA_f1": 0.48,
+   "B1_YASA_det": 7,
+   "B2_Spindler_f1": 0.52381,
+   "B2_Spindler_det": 24,
+   "B4_SUMO_f1": 0.774194,
+   "B4_SUMO_det": 13,
+   "B5_OSPN_f1": 0.283019,
+   "B5_OSPN_det": 88
+  },
+  {
+   "excerpt": "8",
+   "B1_YASA_f1": 0.4762,
+   "B1_YASA_det": 15,
+   "B2_Spindler_f1": 0.631579,
+   "B2_Spindler_det": 47,
+   "B4_SUMO_f1": 0.72093,
+   "B4_SUMO_det": 38,
+   "B5_OSPN_f1": 0.59511,
+   "B5_OSPN_det": 101
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+﻿unit,mean_diff,ci_lo,ci_hi,crosses_zero
+臂配置级（n=7 配置）,-0.0059,-0.0109,-0.0014,False
+片段级嵌套（n=8 片段）,-0.0049,-0.0323,0.0247,True

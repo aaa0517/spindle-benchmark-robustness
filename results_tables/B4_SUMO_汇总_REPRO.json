@@ -1,0 +1,2137 @@
+{
+  "rows": [
+    {
+      "i": 1,
+      "lead": "C3-A1",
+      "fs_raw": 100.0,
+      "dur": 1800.0,
+      "n_det_raw": 71,
+      "infer_sec": 47.052919149398804,
+      "upsampled_50_to_100": false,
+      "seg_sec": 115.0,
+      "vis1": {
+        "all": {
+          "metrics": {
+            "n_det": 42,
+            "n_ref": 52,
+            "tp_det": 36,
+            "tp_ref": 36,
+            "fp": 6,
+            "fn": 16,
+            "recall": 0.6923076923076923,
+            "precision": 0.8571428571428571,
+            "f1": 0.7659574468085107,
+            "include": null,
+            "det_per_hour": 151.2,
+            "ref_per_hour": 187.2
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 42,
+              "n_ref": 52,
+              "tp_det": 36,
+              "tp_ref": 36,
+              "fp": 6,
+              "fn": 16,
+              "recall": 0.6923076923076923,
+              "precision": 0.8571428571428571,
+              "f1": 0.7659574468085107,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 42,
+              "n_ref": 52,
+              "tp_det": 36,
+              "tp_ref": 36,
+              "fp": 6,
+              "fn": 16,
+              "recall": 0.6923076923076923,
+              "precision": 0.8571428571428571,
+              "f1": 0.7659574468085107,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 42,
+              "n_ref": 52,
+              "tp_det": 33,
+              "tp_ref": 33,
+              "fp": 9,
+              "fn": 19,
+              "recall": 0.6346153846153846,
+              "precision": 0.7857142857142857,
+              "f1": 0.7021276595744681,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.06382978723404265,
+          "seg": {
+            "seg_tp": 2504,
+            "seg_fp": 697,
+            "seg_fn": 1736,
+            "dice": 0.6730278188415536,
+            "iou": 0.5071906015799068,
+            "acc": 0.97567
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 40,
+            "n_ref": 52,
+            "tp_det": 36,
+            "tp_ref": 36,
+            "fp": 4,
+            "fn": 16,
+            "recall": 0.6923076923076923,
+            "precision": 0.9,
+            "f1": 0.7826086956521738,
+            "include": [
+              2
+            ],
+            "det_per_hour": 144.0,
+            "ref_per_hour": 187.2
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 40,
+              "n_ref": 52,
+              "tp_det": 36,
+              "tp_ref": 36,
+              "fp": 4,
+              "fn": 16,
+              "recall": 0.6923076923076923,
+              "precision": 0.9,
+              "f1": 0.7826086956521738,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 40,
+              "n_ref": 52,
+              "tp_det": 36,
+              "tp_ref": 36,
+              "fp": 4,
+              "fn": 16,
+              "recall": 0.6923076923076923,
+              "precision": 0.9,
+              "f1": 0.7826086956521738,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 40,
+              "n_ref": 52,
+              "tp_det": 33,
+              "tp_ref": 33,
+              "fp": 7,
+              "fn": 19,
+              "recall": 0.6346153846153846,
+              "precision": 0.825,
+              "f1": 0.717391304347826,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.06521739130434778,
+          "seg": {
+            "seg_tp": 2504,
+            "seg_fp": 617,
+            "seg_fn": 1736,
+            "dice": 0.68034234479011,
+            "iou": 0.5155445748404365,
+            "acc": 0.97647
+          }
+        }
+      },
+      "vis2": {
+        "all": {
+          "metrics": {
+            "n_det": 71,
+            "n_ref": 115,
+            "tp_det": 55,
+            "tp_ref": 56,
+            "fp": 16,
+            "fn": 59,
+            "recall": 0.48695652173913045,
+            "precision": 0.7746478873239436,
+            "f1": 0.5980001941559072,
+            "include": null,
+            "det_per_hour": 142.0,
+            "ref_per_hour": 230.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 71,
+              "n_ref": 115,
+              "tp_det": 55,
+              "tp_ref": 56,
+              "fp": 16,
+              "fn": 59,
+              "recall": 0.48695652173913045,
+              "precision": 0.7746478873239436,
+              "f1": 0.5980001941559072,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 71,
+              "n_ref": 115,
+              "tp_det": 55,
+              "tp_ref": 55,
+              "fp": 16,
+              "fn": 60,
+              "recall": 0.4782608695652174,
+              "precision": 0.7746478873239436,
+              "f1": 0.5913978494623656,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 71,
+              "n_ref": 115,
+              "tp_det": 43,
+              "tp_ref": 43,
+              "fp": 28,
+              "fn": 72,
+              "recall": 0.3739130434782609,
+              "precision": 0.6056338028169014,
+              "f1": 0.4623655913978495,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.13563460275805772,
+          "seg": {
+            "seg_tp": 3945,
+            "seg_fp": 1443,
+            "seg_fn": 7454,
+            "dice": 0.47000655268958125,
+            "iou": 0.30719514094377826,
+            "acc": 0.9505722222222223
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 61,
+            "n_ref": 115,
+            "tp_det": 47,
+            "tp_ref": 48,
+            "fp": 14,
+            "fn": 67,
+            "recall": 0.41739130434782606,
+            "precision": 0.7704918032786885,
+            "f1": 0.5414616584663386,
+            "include": [
+              2
+            ],
+            "det_per_hour": 122.0,
+            "ref_per_hour": 230.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 61,
+              "n_ref": 115,
+              "tp_det": 47,
+              "tp_ref": 48,
+              "fp": 14,
+              "fn": 67,
+              "recall": 0.41739130434782606,
+              "precision": 0.7704918032786885,
+              "f1": 0.5414616584663386,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 61,
+              "n_ref": 115,
+              "tp_det": 47,
+              "tp_ref": 47,
+              "fp": 14,
+              "fn": 68,
+              "recall": 0.40869565217391307,
+              "precision": 0.7704918032786885,
+              "f1": 0.5340909090909091,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 61,
+              "n_ref": 115,
+              "tp_det": 38,
+              "tp_ref": 38,
+              "fp": 23,
+              "fn": 77,
+              "recall": 0.33043478260869563,
+              "precision": 0.6229508196721312,
+              "f1": 0.4318181818181818,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.10964347664815682,
+          "seg": {
+            "seg_tp": 3312,
+            "seg_fp": 1308,
+            "seg_fn": 8087,
+            "dice": 0.4135089581122417,
+            "iou": 0.2606437396710475,
+            "acc": 0.9478055555555556
+          }
+        }
+      }
+    },
+    {
+      "i": 2,
+      "lead": "CZ-A1",
+      "fs_raw": 200.0,
+      "dur": 1800.0,
+      "n_det_raw": 42,
+      "infer_sec": 8.142755508422852,
+      "upsampled_50_to_100": false,
+      "seg_sec": 115.0,
+      "vis1": {
+        "all": {
+          "metrics": {
+            "n_det": 34,
+            "n_ref": 60,
+            "tp_det": 33,
+            "tp_ref": 33,
+            "fp": 1,
+            "fn": 27,
+            "recall": 0.55,
+            "precision": 0.9705882352941176,
+            "f1": 0.7021276595744681,
+            "include": null,
+            "det_per_hour": 122.39999999999999,
+            "ref_per_hour": 216.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 34,
+              "n_ref": 60,
+              "tp_det": 33,
+              "tp_ref": 33,
+              "fp": 1,
+              "fn": 27,
+              "recall": 0.55,
+              "precision": 0.9705882352941176,
+              "f1": 0.7021276595744681,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 34,
+              "n_ref": 60,
+              "tp_det": 32,
+              "tp_ref": 32,
+              "fp": 2,
+              "fn": 28,
+              "recall": 0.5333333333333333,
+              "precision": 0.9411764705882353,
+              "f1": 0.6808510638297872,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 34,
+              "n_ref": 60,
+              "tp_det": 29,
+              "tp_ref": 29,
+              "fp": 5,
+              "fn": 31,
+              "recall": 0.48333333333333334,
+              "precision": 0.8529411764705882,
+              "f1": 0.6170212765957447,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.08510638297872342,
+          "seg": {
+            "seg_tp": 2129,
+            "seg_fp": 250,
+            "seg_fn": 2458,
+            "dice": 0.6112546655182314,
+            "iou": 0.4401488525945834,
+            "acc": 0.97292
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 31,
+            "n_ref": 60,
+            "tp_det": 31,
+            "tp_ref": 31,
+            "fp": 0,
+            "fn": 29,
+            "recall": 0.5166666666666667,
+            "precision": 1.0,
+            "f1": 0.6813186813186815,
+            "include": [
+              2
+            ],
+            "det_per_hour": 111.6,
+            "ref_per_hour": 216.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 31,
+              "n_ref": 60,
+              "tp_det": 31,
+              "tp_ref": 31,
+              "fp": 0,
+              "fn": 29,
+              "recall": 0.5166666666666667,
+              "precision": 1.0,
+              "f1": 0.6813186813186815,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 31,
+              "n_ref": 60,
+              "tp_det": 30,
+              "tp_ref": 30,
+              "fp": 1,
+              "fn": 30,
+              "recall": 0.5,
+              "precision": 0.967741935483871,
+              "f1": 0.6593406593406593,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 31,
+              "n_ref": 60,
+              "tp_det": 27,
+              "tp_ref": 27,
+              "fp": 4,
+              "fn": 33,
+              "recall": 0.45,
+              "precision": 0.8709677419354839,
+              "f1": 0.5934065934065934,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.08791208791208804,
+          "seg": {
+            "seg_tp": 2063,
+            "seg_fp": 198,
+            "seg_fn": 2524,
+            "dice": 0.6025116822429907,
+            "iou": 0.4311389759665622,
+            "acc": 0.97278
+          }
+        }
+      },
+      "vis2": {
+        "all": {
+          "metrics": {
+            "n_det": 42,
+            "n_ref": 52,
+            "tp_det": 35,
+            "tp_ref": 35,
+            "fp": 7,
+            "fn": 17,
+            "recall": 0.6730769230769231,
+            "precision": 0.8333333333333334,
+            "f1": 0.74468085106383,
+            "include": null,
+            "det_per_hour": 84.0,
+            "ref_per_hour": 104.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 42,
+              "n_ref": 52,
+              "tp_det": 35,
+              "tp_ref": 35,
+              "fp": 7,
+              "fn": 17,
+              "recall": 0.6730769230769231,
+              "precision": 0.8333333333333334,
+              "f1": 0.74468085106383,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 42,
+              "n_ref": 52,
+              "tp_det": 34,
+              "tp_ref": 34,
+              "fp": 8,
+              "fn": 18,
+              "recall": 0.6538461538461539,
+              "precision": 0.8095238095238095,
+              "f1": 0.7234042553191489,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 42,
+              "n_ref": 52,
+              "tp_det": 28,
+              "tp_ref": 28,
+              "fp": 14,
+              "fn": 24,
+              "recall": 0.5384615384615384,
+              "precision": 0.6666666666666666,
+              "f1": 0.5957446808510638,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.14893617021276617,
+          "seg": {
+            "seg_tp": 2479,
+            "seg_fp": 490,
+            "seg_fn": 2721,
+            "dice": 0.6069286326355735,
+            "iou": 0.43567662565905096,
+            "acc": 0.9821611111111112
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 39,
+            "n_ref": 52,
+            "tp_det": 34,
+            "tp_ref": 34,
+            "fp": 5,
+            "fn": 18,
+            "recall": 0.6538461538461539,
+            "precision": 0.8717948717948718,
+            "f1": 0.7472527472527474,
+            "include": [
+              2
+            ],
+            "det_per_hour": 78.0,
+            "ref_per_hour": 104.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 39,
+              "n_ref": 52,
+              "tp_det": 34,
+              "tp_ref": 34,
+              "fp": 5,
+              "fn": 18,
+              "recall": 0.6538461538461539,
+              "precision": 0.8717948717948718,
+              "f1": 0.7472527472527474,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 39,
+              "n_ref": 52,
+              "tp_det": 33,
+              "tp_ref": 33,
+              "fp": 6,
+              "fn": 19,
+              "recall": 0.6346153846153846,
+              "precision": 0.8461538461538461,
+              "f1": 0.7252747252747251,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 39,
+              "n_ref": 52,
+              "tp_det": 27,
+              "tp_ref": 27,
+              "fp": 12,
+              "fn": 25,
+              "recall": 0.5192307692307693,
+              "precision": 0.6923076923076923,
+              "f1": 0.5934065934065933,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.15384615384615408,
+          "seg": {
+            "seg_tp": 2423,
+            "seg_fp": 428,
+            "seg_fn": 2777,
+            "dice": 0.6019128058626257,
+            "iou": 0.43052594171997155,
+            "acc": 0.9821944444444445
+          }
+        }
+      }
+    },
+    {
+      "i": 3,
+      "lead": "C3-A1",
+      "fs_raw": 50.0,
+      "dur": 1800.0,
+      "n_det_raw": 24,
+      "infer_sec": 7.597382545471191,
+      "upsampled_50_to_100": true,
+      "seg_sec": 115.0,
+      "vis1": {
+        "all": {
+          "metrics": {
+            "n_det": 11,
+            "n_ref": 5,
+            "tp_det": 4,
+            "tp_ref": 4,
+            "fp": 7,
+            "fn": 1,
+            "recall": 0.8,
+            "precision": 0.36363636363636365,
+            "f1": 0.5000000000000001,
+            "include": null,
+            "det_per_hour": 39.6,
+            "ref_per_hour": 18.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 11,
+              "n_ref": 5,
+              "tp_det": 4,
+              "tp_ref": 4,
+              "fp": 7,
+              "fn": 1,
+              "recall": 0.8,
+              "precision": 0.36363636363636365,
+              "f1": 0.5000000000000001,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 11,
+              "n_ref": 5,
+              "tp_det": 4,
+              "tp_ref": 4,
+              "fp": 7,
+              "fn": 1,
+              "recall": 0.8,
+              "precision": 0.36363636363636365,
+              "f1": 0.5000000000000001,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 11,
+              "n_ref": 5,
+              "tp_det": 3,
+              "tp_ref": 3,
+              "fp": 8,
+              "fn": 2,
+              "recall": 0.6,
+              "precision": 0.2727272727272727,
+              "f1": 0.37499999999999994,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.12500000000000017,
+          "seg": {
+            "seg_tp": 363,
+            "seg_fp": 501,
+            "seg_fn": 97,
+            "dice": 0.5483383685800605,
+            "iou": 0.3777315296566077,
+            "acc": 0.99402
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 10,
+            "n_ref": 5,
+            "tp_det": 4,
+            "tp_ref": 4,
+            "fp": 6,
+            "fn": 1,
+            "recall": 0.8,
+            "precision": 0.4,
+            "f1": 0.5333333333333333,
+            "include": [
+              2
+            ],
+            "det_per_hour": 36.0,
+            "ref_per_hour": 18.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 10,
+              "n_ref": 5,
+              "tp_det": 4,
+              "tp_ref": 4,
+              "fp": 6,
+              "fn": 1,
+              "recall": 0.8,
+              "precision": 0.4,
+              "f1": 0.5333333333333333,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 10,
+              "n_ref": 5,
+              "tp_det": 4,
+              "tp_ref": 4,
+              "fp": 6,
+              "fn": 1,
+              "recall": 0.8,
+              "precision": 0.4,
+              "f1": 0.5333333333333333,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 10,
+              "n_ref": 5,
+              "tp_det": 3,
+              "tp_ref": 3,
+              "fp": 7,
+              "fn": 2,
+              "recall": 0.6,
+              "precision": 0.3,
+              "f1": 0.4,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.1333333333333333,
+          "seg": {
+            "seg_tp": 363,
+            "seg_fp": 446,
+            "seg_fn": 97,
+            "dice": 0.5721040189125296,
+            "iou": 0.40066225165562913,
+            "acc": 0.99457
+          }
+        }
+      },
+      "vis2": {
+        "all": {
+          "metrics": {
+            "n_det": 24,
+            "n_ref": 44,
+            "tp_det": 23,
+            "tp_ref": 23,
+            "fp": 1,
+            "fn": 21,
+            "recall": 0.5227272727272727,
+            "precision": 0.9583333333333334,
+            "f1": 0.6764705882352942,
+            "include": null,
+            "det_per_hour": 48.0,
+            "ref_per_hour": 88.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 24,
+              "n_ref": 44,
+              "tp_det": 23,
+              "tp_ref": 23,
+              "fp": 1,
+              "fn": 21,
+              "recall": 0.5227272727272727,
+              "precision": 0.9583333333333334,
+              "f1": 0.6764705882352942,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 24,
+              "n_ref": 44,
+              "tp_det": 23,
+              "tp_ref": 23,
+              "fp": 1,
+              "fn": 21,
+              "recall": 0.5227272727272727,
+              "precision": 0.9583333333333334,
+              "f1": 0.6764705882352942,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 24,
+              "n_ref": 44,
+              "tp_det": 14,
+              "tp_ref": 14,
+              "fp": 10,
+              "fn": 30,
+              "recall": 0.3181818181818182,
+              "precision": 0.5833333333333334,
+              "f1": 0.4117647058823529,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.26470588235294124,
+          "seg": {
+            "seg_tp": 1622,
+            "seg_fp": 244,
+            "seg_fn": 2778,
+            "dice": 0.5177146504947335,
+            "iou": 0.34926787252368646,
+            "acc": 0.9832111111111111
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 21,
+            "n_ref": 44,
+            "tp_det": 21,
+            "tp_ref": 21,
+            "fp": 0,
+            "fn": 23,
+            "recall": 0.4772727272727273,
+            "precision": 1.0,
+            "f1": 0.6461538461538462,
+            "include": [
+              2
+            ],
+            "det_per_hour": 42.0,
+            "ref_per_hour": 88.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 21,
+              "n_ref": 44,
+              "tp_det": 21,
+              "tp_ref": 21,
+              "fp": 0,
+              "fn": 23,
+              "recall": 0.4772727272727273,
+              "precision": 1.0,
+              "f1": 0.6461538461538462,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 21,
+              "n_ref": 44,
+              "tp_det": 21,
+              "tp_ref": 21,
+              "fp": 0,
+              "fn": 23,
+              "recall": 0.4772727272727273,
+              "precision": 1.0,
+              "f1": 0.6461538461538462,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 21,
+              "n_ref": 44,
+              "tp_det": 13,
+              "tp_ref": 13,
+              "fp": 8,
+              "fn": 31,
+              "recall": 0.29545454545454547,
+              "precision": 0.6190476190476191,
+              "f1": 0.4000000000000001,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.2461538461538461,
+          "seg": {
+            "seg_tp": 1442,
+            "seg_fp": 142,
+            "seg_fn": 2958,
+            "dice": 0.481951871657754,
+            "iou": 0.31748128577719065,
+            "acc": 0.9827777777777778
+          }
+        }
+      }
+    },
+    {
+      "i": 4,
+      "lead": "CZ-A1",
+      "fs_raw": 200.0,
+      "dur": 1800.0,
+      "n_det_raw": 82,
+      "infer_sec": 8.790403127670288,
+      "upsampled_50_to_100": false,
+      "seg_sec": 115.0,
+      "vis1": {
+        "all": {
+          "metrics": {
+            "n_det": 71,
+            "n_ref": 44,
+            "tp_det": 33,
+            "tp_ref": 32,
+            "fp": 38,
+            "fn": 12,
+            "recall": 0.7272727272727273,
+            "precision": 0.4647887323943662,
+            "f1": 0.5671321160042964,
+            "include": null,
+            "det_per_hour": 255.6,
+            "ref_per_hour": 158.4
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 71,
+              "n_ref": 44,
+              "tp_det": 33,
+              "tp_ref": 32,
+              "fp": 38,
+              "fn": 12,
+              "recall": 0.7272727272727273,
+              "precision": 0.4647887323943662,
+              "f1": 0.5671321160042964,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 71,
+              "n_ref": 44,
+              "tp_det": 32,
+              "tp_ref": 32,
+              "fp": 39,
+              "fn": 12,
+              "recall": 0.7272727272727273,
+              "precision": 0.4507042253521127,
+              "f1": 0.5565217391304348,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 71,
+              "n_ref": 44,
+              "tp_det": 20,
+              "tp_ref": 20,
+              "fp": 51,
+              "fn": 24,
+              "recall": 0.45454545454545453,
+              "precision": 0.28169014084507044,
+              "f1": 0.34782608695652173,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.21930602904777463,
+          "seg": {
+            "seg_tp": 2773,
+            "seg_fp": 3837,
+            "seg_fn": 1973,
+            "dice": 0.48837618879887285,
+            "iou": 0.32308050798089244,
+            "acc": 0.9419
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 4,
+            "n_ref": 44,
+            "tp_det": 1,
+            "tp_ref": 1,
+            "fp": 3,
+            "fn": 43,
+            "recall": 0.022727272727272728,
+            "precision": 0.25,
+            "f1": 0.04166666666666667,
+            "include": [
+              2
+            ],
+            "det_per_hour": 14.399999999999999,
+            "ref_per_hour": 158.4
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 4,
+              "n_ref": 44,
+              "tp_det": 1,
+              "tp_ref": 1,
+              "fp": 3,
+              "fn": 43,
+              "recall": 0.022727272727272728,
+              "precision": 0.25,
+              "f1": 0.04166666666666667,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 4,
+              "n_ref": 44,
+              "tp_det": 1,
+              "tp_ref": 1,
+              "fp": 3,
+              "fn": 43,
+              "recall": 0.022727272727272728,
+              "precision": 0.25,
+              "f1": 0.04166666666666667,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 4,
+              "n_ref": 44,
+              "tp_det": 1,
+              "tp_ref": 1,
+              "fp": 3,
+              "fn": 43,
+              "recall": 0.022727272727272728,
+              "precision": 0.25,
+              "f1": 0.04166666666666667,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.0,
+          "seg": {
+            "seg_tp": 85,
+            "seg_fp": 237,
+            "seg_fn": 4661,
+            "dice": 0.033543804262036306,
+            "iou": 0.01705799719044752,
+            "acc": 0.95102
+          }
+        }
+      },
+      "vis2": {
+        "all": {
+          "metrics": {
+            "n_det": 82,
+            "n_ref": 25,
+            "tp_det": 11,
+            "tp_ref": 11,
+            "fp": 71,
+            "fn": 14,
+            "recall": 0.44,
+            "precision": 0.13414634146341464,
+            "f1": 0.205607476635514,
+            "include": null,
+            "det_per_hour": 164.0,
+            "ref_per_hour": 50.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 82,
+              "n_ref": 25,
+              "tp_det": 11,
+              "tp_ref": 11,
+              "fp": 71,
+              "fn": 14,
+              "recall": 0.44,
+              "precision": 0.13414634146341464,
+              "f1": 0.205607476635514,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 82,
+              "n_ref": 25,
+              "tp_det": 11,
+              "tp_ref": 11,
+              "fp": 71,
+              "fn": 14,
+              "recall": 0.44,
+              "precision": 0.13414634146341464,
+              "f1": 0.205607476635514,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 82,
+              "n_ref": 25,
+              "tp_det": 10,
+              "tp_ref": 10,
+              "fp": 72,
+              "fn": 15,
+              "recall": 0.4,
+              "precision": 0.12195121951219512,
+              "f1": 0.18691588785046728,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.01869158878504673,
+          "seg": {
+            "seg_tp": 745,
+            "seg_fp": 6427,
+            "seg_fn": 1755,
+            "dice": 0.15405293631100084,
+            "iou": 0.08345468802509241,
+            "acc": 0.9545444444444444
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 11,
+            "n_ref": 25,
+            "tp_det": 8,
+            "tp_ref": 8,
+            "fp": 3,
+            "fn": 17,
+            "recall": 0.32,
+            "precision": 0.7272727272727273,
+            "f1": 0.4444444444444444,
+            "include": [
+              2
+            ],
+            "det_per_hour": 22.0,
+            "ref_per_hour": 50.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 11,
+              "n_ref": 25,
+              "tp_det": 8,
+              "tp_ref": 8,
+              "fp": 3,
+              "fn": 17,
+              "recall": 0.32,
+              "precision": 0.7272727272727273,
+              "f1": 0.4444444444444444,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 11,
+              "n_ref": 25,
+              "tp_det": 8,
+              "tp_ref": 8,
+              "fp": 3,
+              "fn": 17,
+              "recall": 0.32,
+              "precision": 0.7272727272727273,
+              "f1": 0.4444444444444444,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 11,
+              "n_ref": 25,
+              "tp_det": 7,
+              "tp_ref": 7,
+              "fp": 4,
+              "fn": 18,
+              "recall": 0.28,
+              "precision": 0.6363636363636364,
+              "f1": 0.3888888888888889,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.055555555555555525,
+          "seg": {
+            "seg_tp": 491,
+            "seg_fp": 203,
+            "seg_fn": 2009,
+            "dice": 0.30745147150907953,
+            "iou": 0.18165001849796522,
+            "acc": 0.9877111111111111
+          }
+        }
+      }
+    },
+    {
+      "i": 5,
+      "lead": "CZ-A1",
+      "fs_raw": 200.0,
+      "dur": 1800.0,
+      "n_det_raw": 51,
+      "infer_sec": 8.214313745498657,
+      "upsampled_50_to_100": false,
+      "seg_sec": 115.0,
+      "vis1": {
+        "all": {
+          "metrics": {
+            "n_det": 33,
+            "n_ref": 56,
+            "tp_det": 27,
+            "tp_ref": 27,
+            "fp": 6,
+            "fn": 29,
+            "recall": 0.48214285714285715,
+            "precision": 0.8181818181818182,
+            "f1": 0.6067415730337079,
+            "include": null,
+            "det_per_hour": 118.8,
+            "ref_per_hour": 201.6
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 33,
+              "n_ref": 56,
+              "tp_det": 27,
+              "tp_ref": 27,
+              "fp": 6,
+              "fn": 29,
+              "recall": 0.48214285714285715,
+              "precision": 0.8181818181818182,
+              "f1": 0.6067415730337079,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 33,
+              "n_ref": 56,
+              "tp_det": 27,
+              "tp_ref": 27,
+              "fp": 6,
+              "fn": 29,
+              "recall": 0.48214285714285715,
+              "precision": 0.8181818181818182,
+              "f1": 0.6067415730337079,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 33,
+              "n_ref": 56,
+              "tp_det": 26,
+              "tp_ref": 26,
+              "fp": 7,
+              "fn": 30,
+              "recall": 0.4642857142857143,
+              "precision": 0.7878787878787878,
+              "f1": 0.5842696629213484,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.022471910112359494,
+          "seg": {
+            "seg_tp": 1533,
+            "seg_fp": 505,
+            "seg_fn": 2500,
+            "dice": 0.5050238840388733,
+            "iou": 0.3378140149845747,
+            "acc": 0.96995
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 26,
+            "n_ref": 56,
+            "tp_det": 25,
+            "tp_ref": 25,
+            "fp": 1,
+            "fn": 31,
+            "recall": 0.44642857142857145,
+            "precision": 0.9615384615384616,
+            "f1": 0.6097560975609756,
+            "include": [
+              2
+            ],
+            "det_per_hour": 93.6,
+            "ref_per_hour": 201.6
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 26,
+              "n_ref": 56,
+              "tp_det": 25,
+              "tp_ref": 25,
+              "fp": 1,
+              "fn": 31,
+              "recall": 0.44642857142857145,
+              "precision": 0.9615384615384616,
+              "f1": 0.6097560975609756,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 26,
+              "n_ref": 56,
+              "tp_det": 25,
+              "tp_ref": 25,
+              "fp": 1,
+              "fn": 31,
+              "recall": 0.44642857142857145,
+              "precision": 0.9615384615384616,
+              "f1": 0.6097560975609756,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 26,
+              "n_ref": 56,
+              "tp_det": 24,
+              "tp_ref": 24,
+              "fp": 2,
+              "fn": 32,
+              "recall": 0.42857142857142855,
+              "precision": 0.9230769230769231,
+              "f1": 0.5853658536585366,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.024390243902439046,
+          "seg": {
+            "seg_tp": 1423,
+            "seg_fp": 128,
+            "seg_fn": 2610,
+            "dice": 0.5096704871060171,
+            "iou": 0.34198509973564045,
+            "acc": 0.97262
+          }
+        }
+      },
+      "vis2": {
+        "all": {
+          "metrics": {
+            "n_det": 51,
+            "n_ref": 86,
+            "tp_det": 40,
+            "tp_ref": 40,
+            "fp": 11,
+            "fn": 46,
+            "recall": 0.46511627906976744,
+            "precision": 0.7843137254901961,
+            "f1": 0.583941605839416,
+            "include": null,
+            "det_per_hour": 102.0,
+            "ref_per_hour": 172.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 51,
+              "n_ref": 86,
+              "tp_det": 40,
+              "tp_ref": 40,
+              "fp": 11,
+              "fn": 46,
+              "recall": 0.46511627906976744,
+              "precision": 0.7843137254901961,
+              "f1": 0.583941605839416,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 51,
+              "n_ref": 86,
+              "tp_det": 40,
+              "tp_ref": 40,
+              "fp": 11,
+              "fn": 46,
+              "recall": 0.46511627906976744,
+              "precision": 0.7843137254901961,
+              "f1": 0.583941605839416,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 51,
+              "n_ref": 86,
+              "tp_det": 31,
+              "tp_ref": 31,
+              "fp": 20,
+              "fn": 55,
+              "recall": 0.36046511627906974,
+              "precision": 0.6078431372549019,
+              "f1": 0.45255474452554745,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.13138686131386856,
+          "seg": {
+            "seg_tp": 2352,
+            "seg_fp": 688,
+            "seg_fn": 6248,
+            "dice": 0.4041237113402062,
+            "iou": 0.2532299741602067,
+            "acc": 0.9614666666666667
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 36,
+            "n_ref": 86,
+            "tp_det": 33,
+            "tp_ref": 33,
+            "fp": 3,
+            "fn": 53,
+            "recall": 0.38372093023255816,
+            "precision": 0.9166666666666666,
+            "f1": 0.540983606557377,
+            "include": [
+              2
+            ],
+            "det_per_hour": 72.0,
+            "ref_per_hour": 172.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 36,
+              "n_ref": 86,
+              "tp_det": 33,
+              "tp_ref": 33,
+              "fp": 3,
+              "fn": 53,
+              "recall": 0.38372093023255816,
+              "precision": 0.9166666666666666,
+              "f1": 0.540983606557377,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 36,
+              "n_ref": 86,
+              "tp_det": 33,
+              "tp_ref": 33,
+              "fp": 3,
+              "fn": 53,
+              "recall": 0.38372093023255816,
+              "precision": 0.9166666666666666,
+              "f1": 0.540983606557377,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 36,
+              "n_ref": 86,
+              "tp_det": 25,
+              "tp_ref": 25,
+              "fp": 11,
+              "fn": 61,
+              "recall": 0.29069767441860467,
+              "precision": 0.6944444444444444,
+              "f1": 0.4098360655737705,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.13114754098360648,
+          "seg": {
+            "seg_tp": 1958,
+            "seg_fp": 164,
+            "seg_fn": 6642,
+            "dice": 0.3652303674687558,
+            "iou": 0.22341396622546783,
+            "acc": 0.9621888888888889
+          }
+        }
+      }
+    },
+    {
+      "i": 6,
+      "lead": "CZ-A1",
+      "fs_raw": 200.0,
+      "dur": 1800.0,
+      "n_det_raw": 55,
+      "infer_sec": 5.370147228240967,
+      "upsampled_50_to_100": false,
+      "seg_sec": 115.0,
+      "vis1": {
+        "all": {
+          "metrics": {
+            "n_det": 31,
+            "n_ref": 72,
+            "tp_det": 30,
+            "tp_ref": 30,
+            "fp": 1,
+            "fn": 42,
+            "recall": 0.4166666666666667,
+            "precision": 0.967741935483871,
+            "f1": 0.5825242718446602,
+            "include": null,
+            "det_per_hour": 111.6,
+            "ref_per_hour": 259.2
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 31,
+              "n_ref": 72,
+              "tp_det": 30,
+              "tp_ref": 30,
+              "fp": 1,
+              "fn": 42,
+              "recall": 0.4166666666666667,
+              "precision": 0.967741935483871,
+              "f1": 0.5825242718446602,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 31,
+              "n_ref": 72,
+              "tp_det": 30,
+              "tp_ref": 30,
+              "fp": 1,
+              "fn": 42,
+              "recall": 0.4166666666666667,
+              "precision": 0.967741935483871,
+              "f1": 0.5825242718446602,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 31,
+              "n_ref": 72,
+              "tp_det": 28,
+              "tp_ref": 28,
+              "fp": 3,
+              "fn": 44,
+              "recall": 0.3888888888888889,
+              "precision": 0.9032258064516129,
+              "f1": 0.5436893203883495,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.03883495145631066,
+          "seg": {
+            "seg_tp": 1710,
+            "seg_fp": 298,
+            "seg_fn": 3705,
+            "dice": 0.46073016300687053,
+            "iou": 0.29931734640294066,
+            "acc": 0.95997
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 30,
+            "n_ref": 72,
+            "tp_det": 29,
+            "tp_ref": 29,
+            "fp": 1,
+            "fn": 43,
+            "recall": 0.4027777777777778,
+            "precision": 0.9666666666666667,
+            "f1": 0.5686274509803922,
+            "include": [
+              2
+            ],
+            "det_per_hour": 108.0,
+            "ref_per_hour": 259.2
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 30,
+              "n_ref": 72,
+              "tp_det": 29,
+              "tp_ref": 29,
+              "fp": 1,
+              "fn": 43,
+              "recall": 0.4027777777777778,
+              "precision": 0.9666666666666667,
+              "f1": 0.5686274509803922,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 30,
+              "n_ref": 72,
+              "tp_det": 29,
+              "tp_ref": 29,
+              "fp": 1,
+              "fn": 43,
+              "recall": 0.4027777777777778,
+              "precision": 0.9666666666666667,
+              "f1": 0.5686274509803922,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 30,
+              "n_ref": 72,
+              "tp_det": 27,
+              "tp_ref": 27,
+              "fp": 3,
+              "fn": 45,
+              "recall": 0.375,
+              "precision": 0.9,
+              "f1": 0.5294117647058825,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.039215686274509776,
+          "seg": {
+            "seg_tp": 1600,
+            "seg_fp": 286,
+            "seg_fn": 3815,
+            "dice": 0.43829612381865496,
+            "iou": 0.28065251710226274,
+            "acc": 0.95899
+          }
+        }
+      },
+      "vis2": {
+        "all": {
+          "metrics": {
+            "n_det": 55,
+            "n_ref": 87,
+            "tp_det": 51,
+            "tp_ref": 51,
+            "fp": 4,
+            "fn": 36,
+            "recall": 0.5862068965517241,
+            "precision": 0.9272727272727272,
+            "f1": 0.7183098591549294,
+            "include": null,
+            "det_per_hour": 110.0,
+            "ref_per_hour": 174.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 55,
+              "n_ref": 87,
+              "tp_det": 51,
+              "tp_ref": 51,
+              "fp": 4,
+              "fn": 36,
+              "recall": 0.5862068965517241,
+              "precision": 0.9272727272727272,
+              "f1": 0.7183098591549294,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 55,
+              "n_ref": 87,
+              "tp_det": 51,
+              "tp_ref": 51,
+              "fp": 4,
+              "fn": 36,
+              "recall": 0.5862068965517241,
+              "precision": 0.9272727272727272,
+              "f1": 0.7183098591549294,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 55,
+              "n_ref": 87,
+              "tp_det": 36,
+              "tp_ref": 36,
+              "fp": 19,
+              "fn": 51,
+              "recall": 0.41379310344827586,
+              "precision": 0.6545454545454545,
+              "f1": 0.5070422535211268,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.21126760563380265,
+          "seg": {
+            "seg_tp": 3120,
+            "seg_fp": 332,
+            "seg_fn": 5580,
+            "dice": 0.5134957208689928,
+            "iou": 0.3454384410983171,
+            "acc": 0.9671555555555555
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 42,
+            "n_ref": 87,
+            "tp_det": 40,
+            "tp_ref": 40,
+            "fp": 2,
+            "fn": 47,
+            "recall": 0.45977011494252873,
+            "precision": 0.9523809523809523,
+            "f1": 0.6201550387596899,
+            "include": [
+              2
+            ],
+            "det_per_hour": 84.0,
+            "ref_per_hour": 174.0
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 42,
+              "n_ref": 87,
+              "tp_det": 40,
+              "tp_ref": 40,
+              "fp": 2,
+              "fn": 47,
+              "recall": 0.45977011494252873,
+              "precision": 0.9523809523809523,
+              "f1": 0.6201550387596899,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 42,
+              "n_ref": 87,
+              "tp_det": 40,
+              "tp_ref": 40,
+              "fp": 2,
+              "fn": 47,
+              "recall": 0.45977011494252873,
+              "precision": 0.9523809523809523,
+              "f1": 0.6201550387596899,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 42,
+              "n_ref": 87,
+              "tp_det": 27,
+              "tp_ref": 27,
+              "fp": 15,
+              "fn": 60,
+              "recall": 0.3103448275862069,
+              "precision": 0.6428571428571429,
+              "f1": 0.4186046511627907,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.2015503875968992,
+          "seg": {
+            "seg_tp": 2409,
+            "seg_fp": 240,
+            "seg_fn": 6291,
+            "dice": 0.4245307956648163,
+            "iou": 0.26946308724832213,
+            "acc": 0.9637166666666667
+          }
+        }
+      }
+    },
+    {
+      "i": 7,
+      "lead": "CZ-A1",
+      "fs_raw": 200.0,
+      "dur": 1800.0,
+      "n_det_raw": 24,
+      "infer_sec": 8.702982187271118,
+      "upsampled_50_to_100": false,
+      "seg_sec": 115.0,
+      "vis1": {
+        "all": {
+          "metrics": {
+            "n_det": 13,
+            "n_ref": 18,
+            "tp_det": 12,
+            "tp_ref": 12,
+            "fp": 1,
+            "fn": 6,
+            "recall": 0.6666666666666666,
+            "precision": 0.9230769230769231,
+            "f1": 0.7741935483870968,
+            "include": null,
+            "det_per_hour": 46.8,
+            "ref_per_hour": 64.8
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 13,
+              "n_ref": 18,
+              "tp_det": 12,
+              "tp_ref": 12,
+              "fp": 1,
+              "fn": 6,
+              "recall": 0.6666666666666666,
+              "precision": 0.9230769230769231,
+              "f1": 0.7741935483870968,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 13,
+              "n_ref": 18,
+              "tp_det": 12,
+              "tp_ref": 12,
+              "fp": 1,
+              "fn": 6,
+              "recall": 0.6666666666666666,
+              "precision": 0.9230769230769231,
+              "f1": 0.7741935483870968,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 13,
+              "n_ref": 18,
+              "tp_det": 12,
+              "tp_ref": 12,
+              "fp": 1,
+              "fn": 6,
+              "recall": 0.6666666666666666,
+              "precision": 0.9230769230769231,
+              "f1": 0.7741935483870968,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.0,
+          "seg": {
+            "seg_tp": 811,
+            "seg_fp": 151,
+            "seg_fn": 658,
+            "dice": 0.667215137803373,
+            "iou": 0.5006172839506173,
+            "acc": 0.99191
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 12,
+            "n_ref": 18,
+            "tp_det": 11,
+            "tp_ref": 11,
+            "fp": 1,
+            "fn": 7,
+            "recall": 0.6111111111111112,
+            "precision": 0.9166666666666666,
+            "f1": 0.7333333333333334,
+            "include": [
+              2
+            ],
+            "det_per_hour": 43.199999999999996,
+            "ref_per_hour": 64.8
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 12,
+              "n_ref": 18,
+              "tp_det": 11,
+              "tp_ref": 11,
+              "fp": 1,
+              "fn": 7,
+              "recall": 0.6111111111111112,
+              "precision": 0.9166666666666666,
+              "f1": 0.7333333333333334,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 12,
+              "n_ref": 18,
+              "tp_det": 11,
+              "tp_ref": 11,
+              "fp": 1,
+              "fn": 7,
+              "recall": 0.6111111111111112,
+              "precision": 0.9166666666666666,
+              "f1": 0.7333333333333334,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 12,
+              "n_ref": 18,
+              "tp_det": 11,
+              "tp_ref": 11,
+              "fp": 1,
+              "fn": 7,
+              "recall": 0.6111111111111112,
+              "precision": 0.9166666666666666,
+              "f1": 0.7333333333333334,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.0,
+          "seg": {
+            "seg_tp": 743,
+            "seg_fp": 151,
+            "seg_fn": 726,
+            "dice": 0.6288616165890817,
+            "iou": 0.458641975308642,
+            "acc": 0.99123
+          }
+        }
+      }
+    },
+    {
+      "i": 8,
+      "lead": "CZ-A1",
+      "fs_raw": 200.0,
+      "dur": 1800.0,
+      "n_det_raw": 106,
+      "infer_sec": 7.851363658905029,
+      "upsampled_50_to_100": false,
+      "seg_sec": 115.0,
+      "vis1": {
+        "all": {
+          "metrics": {
+            "n_det": 38,
+            "n_ref": 48,
+            "tp_det": 31,
+            "tp_ref": 31,
+            "fp": 7,
+            "fn": 17,
+            "recall": 0.6458333333333334,
+            "precision": 0.8157894736842105,
+            "f1": 0.7209302325581395,
+            "include": null,
+            "det_per_hour": 136.79999999999998,
+            "ref_per_hour": 172.79999999999998
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 38,
+              "n_ref": 48,
+              "tp_det": 31,
+              "tp_ref": 31,
+              "fp": 7,
+              "fn": 17,
+              "recall": 0.6458333333333334,
+              "precision": 0.8157894736842105,
+              "f1": 0.7209302325581395,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 38,
+              "n_ref": 48,
+              "tp_det": 31,
+              "tp_ref": 31,
+              "fp": 7,
+              "fn": 17,
+              "recall": 0.6458333333333334,
+              "precision": 0.8157894736842105,
+              "f1": 0.7209302325581395,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 38,
+              "n_ref": 48,
+              "tp_det": 27,
+              "tp_ref": 27,
+              "fp": 11,
+              "fn": 21,
+              "recall": 0.5625,
+              "precision": 0.7105263157894737,
+              "f1": 0.627906976744186,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.09302325581395343,
+          "seg": {
+            "seg_tp": 1927,
+            "seg_fp": 542,
+            "seg_fn": 2228,
+            "dice": 0.5818236714975845,
+            "iou": 0.41026186927826275,
+            "acc": 0.9723
+          }
+        },
+        "N2only": {
+          "metrics": {
+            "n_det": 34,
+            "n_ref": 48,
+            "tp_det": 31,
+            "tp_ref": 31,
+            "fp": 3,
+            "fn": 17,
+            "recall": 0.6458333333333334,
+            "precision": 0.9117647058823529,
+            "f1": 0.7560975609756098,
+            "include": [
+              2
+            ],
+            "det_per_hour": 122.39999999999999,
+            "ref_per_hour": 172.79999999999998
+          },
+          "match_methods": {
+            "hit": {
+              "n_det": 34,
+              "n_ref": 48,
+              "tp_det": 31,
+              "tp_ref": 31,
+              "fp": 3,
+              "fn": 17,
+              "recall": 0.6458333333333334,
+              "precision": 0.9117647058823529,
+              "f1": 0.7560975609756098,
+              "method": "hit"
+            },
+            "intersect": {
+              "n_det": 34,
+              "n_ref": 48,
+              "tp_det": 31,
+              "tp_ref": 31,
+              "fp": 3,
+              "fn": 17,
+              "recall": 0.6458333333333334,
+              "precision": 0.9117647058823529,
+              "f1": 0.7560975609756098,
+              "method": "intersect"
+            },
+            "onset": {
+              "n_det": 34,
+              "n_ref": 48,
+              "tp_det": 27,
+              "tp_ref": 27,
+              "fp": 7,
+              "fn": 21,
+              "recall": 0.5625,
+              "precision": 0.7941176470588235,
+              "f1": 0.6585365853658537,
+              "method": "onset"
+            }
+          },
+          "f1_span": 0.09756097560975607,
+          "seg": {
+            "seg_tp": 1927,
+            "seg_fp": 287,
+            "seg_fn": 2228,
+            "dice": 0.6051185429423771,
+            "iou": 0.43381359747861326,
+            "acc": 0.97485
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "vis1": {
+      "all": {
+        "n_det": 273,
+        "n_ref": 355,
+        "tp_det": 206,
+        "tp_ref": 205,
+        "recall": 0.5774647887323944,
+        "precision": 0.7545787545787546,
+        "f1": 0.6542468724582671,
+        "fp": 67,
+        "fn": 150,
+        "seg": {
+          "seg_tp": 13750,
+          "seg_fp": 6781,
+          "seg_fn": 15355,
+          "dice": 0.5540333628817794,
+          "iou": 0.38315777740623086
+        },
+        "per_excerpt": {
+          "f1_mean": 0.6524508560263599,
+          "f1_std": 0.10167304442905721,
+          "n": 8,
+          "recall_mean": 0.6226112429237429,
+          "precision_mean": 0.7726182923618159
+        }
+      },
+      "N2only": {
+        "n_det": 187,
+        "n_ref": 355,
+        "tp_det": 168,
+        "tp_ref": 168,
+        "recall": 0.4732394366197183,
+        "precision": 0.8983957219251337,
+        "f1": 0.6199261992619925,
+        "fp": 19,
+        "fn": 187,
+        "seg": {
+          "seg_tp": 10708,
+          "seg_fp": 2350,
+          "seg_fn": 18397,
+          "dice": 0.5079334961933448,
+          "iou": 0.34042282625973613
+        },
+        "per_excerpt": {
+          "f1_mean": 0.5883427274776458,
+          "f1_std": 0.2385299405541573,
+          "n": 8,
+          "recall_mean": 0.5172315531690532,
+          "precision_mean": 0.7883295625942685
+        }
+      }
+    },
+    "vis2": {
+      "all": {
+        "n_det": 325,
+        "n_ref": 409,
+        "tp_det": 215,
+        "tp_ref": 216,
+        "recall": 0.5281173594132029,
+        "precision": 0.6615384615384615,
+        "f1": 0.5873462547823062,
+        "fp": 110,
+        "fn": 193,
+        "seg": {
+          "seg_tp": 14263,
+          "seg_fp": 9624,
+          "seg_fn": 26536,
+          "dice": 0.4409918684104752,
+          "iou": 0.28286694563988657
+        },
+        "per_excerpt": {
+          "f1_mean": 0.5878350958474818,
+          "f1_std": 0.19783677447677056,
+          "n": 6,
+          "recall_mean": 0.5290139821941363,
+          "precision_mean": 0.7353412247028247
+        }
+      },
+      "N2only": {
+        "n_det": 210,
+        "n_ref": 409,
+        "tp_det": 183,
+        "tp_ref": 184,
+        "recall": 0.44987775061124696,
+        "precision": 0.8714285714285714,
+        "f1": 0.5934071743900182,
+        "fp": 27,
+        "fn": 225,
+        "seg": {
+          "seg_tp": 12035,
+          "seg_fp": 2485,
+          "seg_fn": 28764,
+          "dice": 0.4351127099188344,
+          "iou": 0.2780473154052306
+        },
+        "per_excerpt": {
+          "f1_mean": 0.5900752236057406,
+          "f1_std": 0.10462883975798098,
+          "n": 6,
+          "recall_mean": 0.45200020510696565,
+          "precision_mean": 0.8731011702323178
+        }
+      }
+    }
+  },
+  "lead_strat": {
+    "C3-A1": {
+      "vis1": {
+        "all": {
+          "n_det": 53,
+          "n_ref": 57,
+          "tp_det": 40,
+          "tp_ref": 40,
+          "recall": 0.7017543859649122,
+          "precision": 0.7547169811320755,
+          "f1": 0.7272727272727273,
+          "fp": 13,
+          "fn": 17
+        },
+        "N2only": {
+          "n_det": 50,
+          "n_ref": 57,
+          "tp_det": 40,
+          "tp_ref": 40,
+          "recall": 0.7017543859649122,
+          "precision": 0.8,
+          "f1": 0.7476635514018691,
+          "fp": 10,
+          "fn": 17
+        }
+      },
+      "vis2": {
+        "all": {
+          "n_det": 95,
+          "n_ref": 159,
+          "tp_det": 78,
+          "tp_ref": 79,
+          "recall": 0.4968553459119497,
+          "precision": 0.8210526315789474,
+          "f1": 0.6190787160295373,
+          "fp": 17,
+          "fn": 80
+        },
+        "N2only": {
+          "n_det": 82,
+          "n_ref": 159,
+          "tp_det": 68,
+          "tp_ref": 69,
+          "recall": 0.4339622641509434,
+          "precision": 0.8292682926829268,
+          "f1": 0.5697632058287796,
+          "fp": 14,
+          "fn": 90
+        }
+      }
+    },
+    "CZ-A1": {
+      "vis1": {
+        "all": {
+          "n_det": 220,
+          "n_ref": 298,
+          "tp_det": 166,
+          "tp_ref": 165,
+          "recall": 0.5536912751677853,
+          "precision": 0.7545454545454545,
+          "f1": 0.6386997481578212,
+          "fp": 54,
+          "fn": 133
+        },
+        "N2only": {
+          "n_det": 137,
+          "n_ref": 298,
+          "tp_det": 128,
+          "tp_ref": 128,
+          "recall": 0.42953020134228187,
+          "precision": 0.9343065693430657,
+          "f1": 0.5885057471264367,
+          "fp": 9,
+          "fn": 170
+        }
+      },
+      "vis2": {
+        "all": {
+          "n_det": 230,
+          "n_ref": 250,
+          "tp_det": 137,
+          "tp_ref": 137,
+          "recall": 0.548,
+          "precision": 0.5956521739130435,
+          "f1": 0.5708333333333334,
+          "fp": 93,
+          "fn": 113
+        },
+        "N2only": {
+          "n_det": 128,
+          "n_ref": 250,
+          "tp_det": 115,
+          "tp_ref": 115,
+          "recall": 0.46,
+          "precision": 0.8984375,
+          "f1": 0.6084656084656086,
+          "fp": 13,
+          "fn": 135
+        }
+      }
+    }
+  },
+  "config": {
+    "algorithm": "SUMO (Kaulen et al. 2022, Sci Rep 12:7686) —— 官方公开权重零样本推理",
+    "checkpoint": "D:\\1-学习（专业）\\刘珊（论文，机器学习项目）\\脑电分析\\N2算法横评_文献集\\论文一_工作区\\02_代码\\_deps\\sumo\\output\\final.ckpt",
+    "weight_kb": 310.5,
+    "mode": "按 115 s 无重叠切段后拼接（SUMU 论文段长）",
+    "preprocessing": "SUMO 官方预处理：0.3-30 Hz 带通 -> 降采样 100 Hz -> z 标准化（调用上游 a7/butter_filter.py）",
+    "preprocessing_note": "⚠️ 与前两代不对称：B1/B2 吃统一预处理（100 Hz/0.3-35 Hz/50 Hz 陷波）后的信号；SUMO 要求自己的预处理，故本臂从原始物理量出发。这是跨代方法不可通约性的直接证据，论文必须写明。",
+    "match": "重叠匹配（论文 §2.2.2 的 Hit 方法），允许一对多；与 B1/B2 同口径",
+    "seg_metric": "另报逐样本 Dice / IoU（三代特有的分割口径），与检测口径区分",
+    "windows": {
+      "vis1": [
+        0.0,
+        1000.0
+      ],
+      "vis2": [
+        0.0,
+        1800.0
+      ]
+    },
+    "includes": {
+      "all": "SUMO 原生工作方式：全时段检测，不使用任何分期信息",
+      "N2only": "只在 N2 期报告（按事件起点筛），与 B1/B2 的 N2only 同口径"
+    },
+    "lead_note": "导联不统一（excerpt1/3=C3-A1，其余=CZ-A1），分层报告，不合并"
+  }
+}

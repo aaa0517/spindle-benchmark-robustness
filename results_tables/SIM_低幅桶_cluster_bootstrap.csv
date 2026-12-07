@@ -1,0 +1,5 @@
+﻿arm,obs_hit_rate,cluster_ci_lo,cluster_ci_hi
+YASA,0.0075,0.0,0.0244
+Spindler,0.2239,0.16,0.2794
+SUMO,0.0075,0.0,0.0244
+OpenSpindleNet,0.5746,0.518,0.6364

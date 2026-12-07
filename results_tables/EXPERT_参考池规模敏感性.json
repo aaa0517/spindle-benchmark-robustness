@@ -1,0 +1,72 @@
+{
+  "design": "固定同一批检测事件（excerpt 1-6, include=all, 0-1000 s, onset 一对一贪心 τ=0.5 s）；vis1 池按片段等比下采样至 198（largest remainder 精确分配），片内无放回随机抽取；B = 10000 次重复",
+  "B": 10000,
+  "seed": 20261015,
+  "target_nref": 198,
+  "alloc": {
+    "1": 36,
+    "2": 41,
+    "3": 4,
+    "4": 30,
+    "5": 38,
+    "6": 49
+  },
+  "per_arm": {
+    "YASA": {
+      "matched_vis1": 63,
+      "matched_vis2": 60,
+      "n_det": 71,
+      "f1_vis1": 0.35,
+      "f1_vis2": 0.4461,
+      "f1_ds_mean": 0.3236,
+      "f1_ds_sd": 0.0234,
+      "f1_ds_ci": [
+        0.2751,
+        0.3717
+      ],
+      "p_vis2_outside": 0.0
+    },
+    "Spindler": {
+      "matched_vis1": 169,
+      "matched_vis2": 155,
+      "n_det": 360,
+      "f1_vis1": 0.5208,
+      "f1_vis2": 0.5556,
+      "f1_ds_mean": 0.416,
+      "f1_ds_sd": 0.0116,
+      "f1_ds_ci": [
+        0.3943,
+        0.4373
+      ],
+      "p_vis2_outside": 0.0
+    },
+    "SUMO": {
+      "matched_vis1": 155,
+      "matched_vis2": 121,
+      "n_det": 222,
+      "f1_vis1": 0.6067,
+      "f1_vis2": 0.5762,
+      "f1_ds_mean": 0.5067,
+      "f1_ds_sd": 0.0185,
+      "f1_ds_ci": [
+        0.4714,
+        0.5429
+      ],
+      "p_vis2_outside": 0.0
+    },
+    "OpenSpindleNet": {
+      "matched_vis1": 249,
+      "matched_vis2": 186,
+      "n_det": 676,
+      "f1_vis1": 0.5161,
+      "f1_vis2": 0.4256,
+      "f1_ds_mean": 0.3906,
+      "f1_ds_sd": 0.0061,
+      "f1_ds_ci": [
+        0.3799,
+        0.4027
+      ],
+      "p_vis2_outside": 0.0
+    }
+  }
+}

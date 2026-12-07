@@ -1,0 +1,85 @@
+{
+  "window": [
+    0.0,
+    1000.0
+  ],
+  "excerpts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "n_vis1_total": 289,
+  "n_vis2_total": 198,
+  "tau=0.3": {
+    "matched": 127,
+    "precision": 0.6414,
+    "recall": 0.4394,
+    "f1": 0.5216
+  },
+  "tau=0.5": {
+    "matched": 157,
+    "precision": 0.7929,
+    "recall": 0.5433,
+    "f1": 0.6448
+  },
+  "tau=1.0": {
+    "matched": 159,
+    "precision": 0.803,
+    "recall": 0.5502,
+    "f1": 0.653
+  },
+  "tau=0.5_onset_diff_abs": {
+    "n_pairs": 157,
+    "median": 0.17,
+    "mean": 0.182,
+    "p75": 0.26,
+    "p95": 0.38,
+    "max": 0.43
+  },
+  "per_excerpt_f1_t0.5_mean_sd": {
+    "mean": 0.5704,
+    "sd": 0.2368
+  },
+  "four_arm_ranking": {
+    "vis1": [
+      [
+        "SUMO",
+        0.6542
+      ],
+      [
+        "Spindler",
+        0.5864
+      ],
+      [
+        "OpenSpindleNet",
+        0.5343
+      ],
+      [
+        "YASA",
+        0.3839
+      ]
+    ],
+    "vis2": [
+      [
+        "Spindler",
+        0.5979
+      ],
+      [
+        "SUMO",
+        0.5873
+      ],
+      [
+        "OpenSpindleNet",
+        0.4876
+      ],
+      [
+        "YASA",
+        0.39
+      ]
+    ]
+  },
+  "four_arm_note": "pooled F1 直接取自各臂官方汇总 JSON（include=all，Spindler 为 A_self_selected 自选阈值口径）；vis1 行 8 段（n_ref=355），vis2 行仅 6 段（n_ref=409，窗口 0-1800 s）。两列匹配窗口不同，不可逐事件互比，只读排名敏感性。"
+}

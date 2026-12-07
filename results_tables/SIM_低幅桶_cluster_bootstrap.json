@@ -1,0 +1,54 @@
+{
+  "低幅桶定义": "幅值 A ≤ 17.23 μV（参数化三分位最低桶）",
+  "N_events": 134,
+  "N_segs": 7,
+  "重采样": "以段为整体有放回重采样 B=10000",
+  "种子": 20261015,
+  "rows": [
+    {
+      "arm": "YASA",
+      "obs_hit_rate": 0.0075,
+      "cluster_ci_lo": 0.0,
+      "cluster_ci_hi": 0.0244
+    },
+    {
+      "arm": "Spindler",
+      "obs_hit_rate": 0.2239,
+      "cluster_ci_lo": 0.16,
+      "cluster_ci_hi": 0.2794
+    },
+    {
+      "arm": "SUMO",
+      "obs_hit_rate": 0.0075,
+      "cluster_ci_lo": 0.0,
+      "cluster_ci_hi": 0.0244
+    },
+    {
+      "arm": "OpenSpindleNet",
+      "obs_hit_rate": 0.5746,
+      "cluster_ci_lo": 0.518,
+      "cluster_ci_hi": 0.6364
+    }
+  ],
+  "pair_diffs": [
+    {
+      "pair": "Spindler-OpenSpindleNet",
+      "obs_diff": -0.3507,
+      "ci_lo": -0.4453,
+      "ci_hi": -0.2782
+    },
+    {
+      "pair": "SUMO-OpenSpindleNet",
+      "obs_diff": -0.5672,
+      "ci_lo": -0.6241,
+      "ci_hi": -0.5145
+    },
+    {
+      "pair": "YASA-OpenSpindleNet",
+      "obs_diff": -0.5672,
+      "ci_lo": -0.6241,
+      "ci_hi": -0.5145
+    }
+  ],
+  "note": "段级 cluster bootstrap 的 95% 百分位区间；以段为整体重采样以保留段内相关。与表 5-12 事件级 Wilson 区间并列解读：若 cluster 区间仍不重叠，则「臂间差异集中在低幅值桶」得到考虑段级聚类后的支持；若重叠则降级为描述性观察。该区间为探索性描述证据，不替代校正后检验。"
+}

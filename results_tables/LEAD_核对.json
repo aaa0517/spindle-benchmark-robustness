@@ -1,0 +1,78 @@
+{
+ "leads": {
+  "1": "C3-A1",
+  "2": "CZ-A1",
+  "3": "C3-A1",
+  "4": "CZ-A1",
+  "5": "CZ-A1",
+  "6": "CZ-A1",
+  "7": "CZ-A1",
+  "8": "CZ-A1"
+ },
+ "table": {
+  "YASA": {
+   "C3-A1": null,
+   "CZ-A1": null
+  },
+  "Spindler": {
+   "C3-A1": {
+    "n_det": 129,
+    "n_ref": 57,
+    "tp_det": 48,
+    "tp_ref": 48,
+    "precision": 0.372,
+    "recall": 0.842,
+    "f1": 0.516
+   },
+   "CZ-A1": {
+    "n_det": 302,
+    "n_ref": 298,
+    "tp_det": 182,
+    "tp_ref": 183,
+    "precision": 0.603,
+    "recall": 0.614,
+    "f1": 0.608
+   }
+  },
+  "SUMO": {
+   "C3-A1": {
+    "n_det": 53,
+    "n_ref": 57,
+    "tp_det": 40,
+    "tp_ref": 40,
+    "precision": 0.755,
+    "recall": 0.702,
+    "f1": 0.727
+   },
+   "CZ-A1": {
+    "n_det": 220,
+    "n_ref": 298,
+    "tp_det": 166,
+    "tp_ref": 165,
+    "precision": 0.755,
+    "recall": 0.554,
+    "f1": 0.639
+   }
+  },
+  "OpenSpindleNet": {
+   "C3-A1": {
+    "n_det": 210,
+    "n_ref": 57,
+    "tp_det": 56,
+    "tp_ref": 55,
+    "precision": 0.267,
+    "recall": 0.965,
+    "f1": 0.418
+   },
+   "CZ-A1": {
+    "n_det": 654,
+    "n_ref": 298,
+    "tp_det": 272,
+    "tp_ref": 265,
+    "precision": 0.416,
+    "recall": 0.889,
+    "f1": 0.567
+   }
+  }
+ }
+}

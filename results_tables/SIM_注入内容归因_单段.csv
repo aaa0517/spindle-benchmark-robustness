@@ -1,0 +1,13 @@
+﻿cond,arm,n_det,raw
+A 纯背景,Spindler,72,72
+A 纯背景,OSPN,63,63
+A 纯背景,SUMO,3,3
+B1 背景+慢波,Spindler,0,0
+B1 背景+慢波,OSPN,22,22
+B1 背景+慢波,SUMO,0,0
+B2 背景+纺锤,Spindler,78,78
+B2 背景+纺锤,OSPN,78,78
+B2 背景+纺锤,SUMO,52,52
+B3 背景+慢波+纺锤,Spindler,41,41
+B3 背景+慢波+纺锤,OSPN,62,62
+B3 背景+慢波+纺锤,SUMO,17,17

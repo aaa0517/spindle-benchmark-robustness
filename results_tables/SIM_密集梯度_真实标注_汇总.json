@@ -1,0 +1,381 @@
+{
+ "meta": {
+  "dataset": "DREAMS vis1 / first 1000 s",
+  "n_excerpt": 8,
+  "win_sec": 1000.0,
+  "real_rate_per_min": 0.7,
+  "matching": "Hit one-to-many, tp_det for P / tp_ref for R",
+  "caveat": "0× 与真实臂略异：四臂均用 sim_detectors 统一接口，Spindler 用固定参数而非逐段自选；故绝对 F1 只作本实验内部基线，翻转点才是结论。"
+ },
+ "summary": {
+  "ALL": {
+   "curves": {
+    "0.0": {
+     "YASA": 0.4179,
+     "Spindler": 0.569,
+     "SUMO": 0.579,
+     "OSPN": 0.5338
+    },
+    "0.5": {
+     "YASA": 0.4188,
+     "Spindler": 0.572,
+     "SUMO": 0.5647,
+     "OSPN": 0.5319
+    },
+    "1.0": {
+     "YASA": 0.4197,
+     "Spindler": 0.5731,
+     "SUMO": 0.5523,
+     "OSPN": 0.5308
+    },
+    "2.0": {
+     "YASA": 0.4095,
+     "Spindler": 0.5735,
+     "SUMO": 0.526,
+     "OSPN": 0.5284
+    },
+    "4.0": {
+     "YASA": 0.3824,
+     "Spindler": 0.5756,
+     "SUMO": 0.4837,
+     "OSPN": 0.5271
+    },
+    "8.0": {
+     "YASA": 0.3333,
+     "Spindler": 0.5706,
+     "SUMO": 0.3685,
+     "OSPN": 0.5386
+    },
+    "16.0": {
+     "YASA": 0.2439,
+     "Spindler": 0.5558,
+     "SUMO": 0.2359,
+     "OSPN": 0.5554
+    },
+    "32.0": {
+     "YASA": 0.049,
+     "Spindler": 0.4754,
+     "SUMO": 0.1263,
+     "OSPN": 0.5701
+    },
+    "64.0": {
+     "YASA": 0.0112,
+     "Spindler": 0.3257,
+     "SUMO": 0.0546,
+     "OSPN": 0.5715
+    }
+   },
+   "orders": {
+    "0.00": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B5_OSPN",
+     "B1_YASA"
+    ],
+    "0.50": [
+     "B2_Spindler",
+     "B4_SUMO",
+     "B5_OSPN",
+     "B1_YASA"
+    ],
+    "1.00": [
+     "B2_Spindler",
+     "B4_SUMO",
+     "B5_OSPN",
+     "B1_YASA"
+    ],
+    "2.00": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "4.00": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "8.00": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "16.00": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B1_YASA",
+     "B4_SUMO"
+    ],
+    "32.00": [
+     "B5_OSPN",
+     "B2_Spindler",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "64.00": [
+     "B5_OSPN",
+     "B2_Spindler",
+     "B4_SUMO",
+     "B1_YASA"
+    ]
+   },
+   "order_at_0x": [
+    "B4_SUMO",
+    "B2_Spindler",
+    "B5_OSPN",
+    "B1_YASA"
+   ],
+   "first_flip": 0.5,
+   "sumo_spindler_zero_cross": 0.290894976599147,
+   "n_excerpt": 8
+  },
+  "C3-A1": {
+   "curves": {
+    "0.0": {
+     "YASA": 0.5122,
+     "Spindler": 0.519,
+     "SUMO": 0.6347,
+     "OSPN": 0.4163
+    },
+    "0.5": {
+     "YASA": 0.5122,
+     "Spindler": 0.5223,
+     "SUMO": 0.6206,
+     "OSPN": 0.4134
+    },
+    "1.0": {
+     "YASA": 0.5122,
+     "Spindler": 0.529,
+     "SUMO": 0.6269,
+     "OSPN": 0.4119
+    },
+    "2.0": {
+     "YASA": 0.475,
+     "Spindler": 0.5263,
+     "SUMO": 0.6188,
+     "OSPN": 0.415
+    },
+    "4.0": {
+     "YASA": 0.4615,
+     "Spindler": 0.5517,
+     "SUMO": 0.5733,
+     "OSPN": 0.409
+    },
+    "8.0": {
+     "YASA": 0.3836,
+     "Spindler": 0.5612,
+     "SUMO": 0.481,
+     "OSPN": 0.4218
+    },
+    "16.0": {
+     "YASA": 0.2424,
+     "Spindler": 0.576,
+     "SUMO": 0.3143,
+     "OSPN": 0.4522
+    },
+    "32.0": {
+     "YASA": 0.0667,
+     "Spindler": 0.4673,
+     "SUMO": 0.1311,
+     "OSPN": 0.4951
+    },
+    "64.0": {
+     "YASA": 0.0,
+     "Spindler": 0.5155,
+     "SUMO": 0.0678,
+     "OSPN": 0.5543
+    }
+   },
+   "orders": {
+    "0.00": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B1_YASA",
+     "B5_OSPN"
+    ],
+    "0.50": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B1_YASA",
+     "B5_OSPN"
+    ],
+    "1.00": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B1_YASA",
+     "B5_OSPN"
+    ],
+    "2.00": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B1_YASA",
+     "B5_OSPN"
+    ],
+    "4.00": [
+     "B4_SUMO",
+     "B2_Spindler",
+     "B1_YASA",
+     "B5_OSPN"
+    ],
+    "8.00": [
+     "B2_Spindler",
+     "B4_SUMO",
+     "B5_OSPN",
+     "B1_YASA"
+    ],
+    "16.00": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "32.00": [
+     "B5_OSPN",
+     "B2_Spindler",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "64.00": [
+     "B5_OSPN",
+     "B2_Spindler",
+     "B4_SUMO",
+     "B1_YASA"
+    ]
+   },
+   "order_at_0x": [
+    "B4_SUMO",
+    "B2_Spindler",
+    "B1_YASA",
+    "B5_OSPN"
+   ],
+   "first_flip": 8.0,
+   "sumo_spindler_zero_cross": 4.8483409490193905,
+   "n_excerpt": 2
+  },
+  "CZ-A1": {
+   "curves": {
+    "0.0": {
+     "YASA": 0.3979,
+     "Spindler": 0.582,
+     "SUMO": 0.5669,
+     "OSPN": 0.5667
+    },
+    "0.5": {
+     "YASA": 0.399,
+     "Spindler": 0.5849,
+     "SUMO": 0.5524,
+     "OSPN": 0.5649
+    },
+    "1.0": {
+     "YASA": 0.4,
+     "Spindler": 0.5845,
+     "SUMO": 0.5355,
+     "OSPN": 0.5641
+    },
+    "2.0": {
+     "YASA": 0.3958,
+     "Spindler": 0.5856,
+     "SUMO": 0.5049,
+     "OSPN": 0.5601
+    },
+    "4.0": {
+     "YASA": 0.366,
+     "Spindler": 0.5817,
+     "SUMO": 0.4635,
+     "OSPN": 0.5603
+    },
+    "8.0": {
+     "YASA": 0.3233,
+     "Spindler": 0.5731,
+     "SUMO": 0.3443,
+     "OSPN": 0.5715
+    },
+    "16.0": {
+     "YASA": 0.2442,
+     "Spindler": 0.5512,
+     "SUMO": 0.2196,
+     "OSPN": 0.583
+    },
+    "32.0": {
+     "YASA": 0.0456,
+     "Spindler": 0.4773,
+     "SUMO": 0.1254,
+     "OSPN": 0.5898
+    },
+    "64.0": {
+     "YASA": 0.0133,
+     "Spindler": 0.2823,
+     "SUMO": 0.0521,
+     "OSPN": 0.576
+    }
+   },
+   "orders": {
+    "0.00": [
+     "B2_Spindler",
+     "B4_SUMO",
+     "B5_OSPN",
+     "B1_YASA"
+    ],
+    "0.50": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "1.00": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "2.00": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "4.00": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "8.00": [
+     "B2_Spindler",
+     "B5_OSPN",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "16.00": [
+     "B5_OSPN",
+     "B2_Spindler",
+     "B1_YASA",
+     "B4_SUMO"
+    ],
+    "32.00": [
+     "B5_OSPN",
+     "B2_Spindler",
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "64.00": [
+     "B5_OSPN",
+     "B2_Spindler",
+     "B4_SUMO",
+     "B1_YASA"
+    ]
+   },
+   "order_at_0x": [
+    "B2_Spindler",
+    "B4_SUMO",
+    "B5_OSPN",
+    "B1_YASA"
+   ],
+   "first_flip": 0.5,
+   "sumo_spindler_zero_cross": null,
+   "n_excerpt": 6
+  }
+ }
+}

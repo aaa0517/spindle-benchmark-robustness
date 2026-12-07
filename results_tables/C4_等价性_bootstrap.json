@@ -1,0 +1,39 @@
+{
+  "design": "C4（cal_post：先验总量 + 按 P(N2) 降序取格）与 pos_tech（技师 N2 位置天花板）在 vis1 参考上的配对差值；两套重采样单位：臂配置级（7 配置整体重采样）与片段级嵌套（8 excerpt 重采样 → 逐臂 pooled → 7 臂宏平均）",
+  "B": 10000,
+  "seed": 20261015,
+  "ref": "vis1",
+  "levels": [
+    "cal_post",
+    "pos_tech"
+  ],
+  "anchor": {
+    "pos_tech_macro": 0.5419,
+    "cal_post_macro": 0.536,
+    "diff": -0.0059
+  },
+  "per_arm_diff": {
+    "B1_default": -0.0184,
+    "B1_loose": -0.0086,
+    "B1_widefreq": 0.0,
+    "B2_oracle": -0.0019,
+    "B2_self": -0.0074,
+    "B4_sumo": -0.0079,
+    "B5_ospn": 0.0029
+  },
+  "max_abs_per_arm_diff": 0.0184,
+  "arm_level": {
+    "ci": [
+      -0.0109,
+      -0.0014
+    ],
+    "crosses_zero": false
+  },
+  "segment_level": {
+    "ci": [
+      -0.0323,
+      0.0247
+    ],
+    "crosses_zero": true
+  }
+}

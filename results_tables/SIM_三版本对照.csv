@@ -1,0 +1,13 @@
+﻿arm,arm_cn,version,version_cn,f1,prec,rec,n_det,n_ref
+B1_YASA,YASA,orig,原版仿真（慢波 46.9/min）,0.1777,1.0,0.0975,39,400
+B1_YASA,YASA,physio,生理版仿真（慢波 0.7/min）,0.6063,1.0,0.435,174,400
+B1_YASA,YASA,real,真实臂（DREAMS vis1）,0.3839,0.9247,0.2423,93,355
+B2_Spindler,Spindler,orig,原版仿真（慢波 46.9/min）,0.8176,0.9929,0.695,280,400
+B2_Spindler,Spindler,physio,生理版仿真（慢波 0.7/min）,0.8309,0.7446,0.94,505,400
+B2_Spindler,Spindler,real,真实臂（DREAMS vis1）,0.5864,0.5336,0.6507,431,355
+B4_SUMO,SUMO,orig,原版仿真（慢波 46.9/min）,0.5362,0.9737,0.37,152,400
+B4_SUMO,SUMO,physio,生理版仿真（慢波 0.7/min）,0.9004,0.991,0.825,333,400
+B4_SUMO,SUMO,real,真实臂（DREAMS vis1）,0.6542,0.7546,0.5775,273,355
+B5_OSPN,OpenSpindleNet,orig,原版仿真（慢波 46.9/min）,0.7395,0.6785,0.8125,479,400
+B5_OSPN,OpenSpindleNet,physio,生理版仿真（慢波 0.7/min）,0.6225,0.4779,0.8925,747,400
+B5_OSPN,OpenSpindleNet,real,真实臂（DREAMS vis1）,0.5343,0.3796,0.9014,864,355

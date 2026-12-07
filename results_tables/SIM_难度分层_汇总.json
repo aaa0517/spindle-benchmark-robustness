@@ -1,0 +1,153 @@
+{
+  "note": "事后观察性分桶（注入参数非受控操纵），探索性证据；命中 = 真事件起点 ±0.5 s 内有该臂匹配记录（逐事件匹配表只含匹配对）",
+  "参数化_n_events": 400,
+  "参数化_幅值A(uV)_三分位边界": [
+    3.71,
+    17.23,
+    30.24,
+    44.82
+  ],
+  "参数化_时长dur(s)_三分位边界": [
+    0.4,
+    0.94,
+    1.56,
+    2.19
+  ],
+  "参数化_总体命中率": {
+    "YASA": 0.0975,
+    "Spindler": 0.695,
+    "SUMO": 0.37,
+    "OpenSpindleNet": 0.8125
+  },
+  "参数化_分层表": [
+    {
+      "stratify": "幅值A(uV)",
+      "bin": "3.71–17.23",
+      "n": 134,
+      "hit_YASA": 0.0,
+      "hit_Spindler": 0.209,
+      "hit_SUMO": 0.0,
+      "hit_OpenSpindleNet": 0.5746
+    },
+    {
+      "stratify": "幅值A(uV)",
+      "bin": "17.23–30.23",
+      "n": 133,
+      "hit_YASA": 0.0301,
+      "hit_Spindler": 0.9098,
+      "hit_SUMO": 0.2857,
+      "hit_OpenSpindleNet": 0.9098
+    },
+    {
+      "stratify": "幅值A(uV)",
+      "bin": "30.23–44.82",
+      "n": 133,
+      "hit_YASA": 0.2632,
+      "hit_Spindler": 0.9699,
+      "hit_SUMO": 0.8271,
+      "hit_OpenSpindleNet": 0.9549
+    },
+    {
+      "stratify": "时长dur(s)",
+      "bin": "0.40–0.94",
+      "n": 135,
+      "hit_YASA": 0.0519,
+      "hit_Spindler": 0.5926,
+      "hit_SUMO": 0.2296,
+      "hit_OpenSpindleNet": 0.7556
+    },
+    {
+      "stratify": "时长dur(s)",
+      "bin": "0.94–1.56",
+      "n": 132,
+      "hit_YASA": 0.0985,
+      "hit_Spindler": 0.7348,
+      "hit_SUMO": 0.3864,
+      "hit_OpenSpindleNet": 0.8333
+    },
+    {
+      "stratify": "时长dur(s)",
+      "bin": "1.56–2.19",
+      "n": 133,
+      "hit_YASA": 0.1429,
+      "hit_Spindler": 0.7594,
+      "hit_SUMO": 0.4962,
+      "hit_OpenSpindleNet": 0.8496
+    }
+  ],
+  "QPS_n_events": 400,
+  "QPS_幅值A(uV)_三分位边界": [
+    2.94,
+    17.23,
+    30.24,
+    44.82
+  ],
+  "QPS_时长dur(s)_三分位边界": [
+    0.4,
+    0.94,
+    1.54,
+    2.19
+  ],
+  "QPS_总体命中率": {
+    "YASA": 0.14,
+    "Spindler": 0.7425,
+    "SUMO": 0.435,
+    "OpenSpindleNet": 0.8375
+  },
+  "QPS_分层表": [
+    {
+      "stratify": "幅值A(uV)",
+      "bin": "2.94–17.23",
+      "n": 134,
+      "hit_YASA": 0.0075,
+      "hit_Spindler": 0.291,
+      "hit_SUMO": 0.0075,
+      "hit_OpenSpindleNet": 0.6045
+    },
+    {
+      "stratify": "幅值A(uV)",
+      "bin": "17.23–30.23",
+      "n": 133,
+      "hit_YASA": 0.0827,
+      "hit_Spindler": 0.9549,
+      "hit_SUMO": 0.406,
+      "hit_OpenSpindleNet": 0.9323
+    },
+    {
+      "stratify": "幅值A(uV)",
+      "bin": "30.23–44.82",
+      "n": 133,
+      "hit_YASA": 0.3308,
+      "hit_Spindler": 0.985,
+      "hit_SUMO": 0.8947,
+      "hit_OpenSpindleNet": 0.9774
+    },
+    {
+      "stratify": "时长dur(s)",
+      "bin": "0.40–0.94",
+      "n": 135,
+      "hit_YASA": 0.0741,
+      "hit_Spindler": 0.6667,
+      "hit_SUMO": 0.3111,
+      "hit_OpenSpindleNet": 0.8
+    },
+    {
+      "stratify": "时长dur(s)",
+      "bin": "0.94–1.54",
+      "n": 132,
+      "hit_YASA": 0.1364,
+      "hit_Spindler": 0.75,
+      "hit_SUMO": 0.4242,
+      "hit_OpenSpindleNet": 0.8409
+    },
+    {
+      "stratify": "时长dur(s)",
+      "bin": "1.54–2.19",
+      "n": 133,
+      "hit_YASA": 0.2105,
+      "hit_Spindler": 0.812,
+      "hit_SUMO": 0.5714,
+      "hit_OpenSpindleNet": 0.8722
+    }
+  ]
+}

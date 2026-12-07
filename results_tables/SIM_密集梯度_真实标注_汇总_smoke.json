@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "dataset": "DREAMS vis1 / first 1000 s",
+  "n_excerpt": 8,
+  "win_sec": 1000.0,
+  "real_rate_per_min": 0.7,
+  "matching": "Hit one-to-many, tp_det for P / tp_ref for R",
+  "caveat": "0× 与真实臂略异：四臂均用 sim_detectors 统一接口，Spindler 用固定参数而非逐段自选；故绝对 F1 只作本实验内部基线，翻转点才是结论。"
+ },
+ "summary": {
+  "ALL": {
+   "curves": {
+    "0.0": {
+     "YASA": 0.4857,
+     "SUMO": 0.6517
+    },
+    "0.5": {
+     "YASA": 0.4857,
+     "SUMO": 0.6353
+    },
+    "1.0": {
+     "YASA": 0.4857,
+     "SUMO": 0.6429
+    },
+    "2.0": {
+     "YASA": 0.4412,
+     "SUMO": 0.6259
+    },
+    "4.0": {
+     "YASA": 0.4242,
+     "SUMO": 0.5724
+    },
+    "8.0": {
+     "YASA": 0.3226,
+     "SUMO": 0.4348
+    },
+    "16.0": {
+     "YASA": 0.1429,
+     "SUMO": 0.2295
+    },
+    "32.0": {
+     "YASA": 0.0,
+     "SUMO": 0.0741
+    },
+    "64.0": {
+     "YASA": 0.0,
+     "SUMO": 0.0741
+    }
+   },
+   "orders": {
+    "0.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "0.50": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "1.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "2.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "4.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "8.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "16.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "32.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "64.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ]
+   },
+   "order_at_0x": [
+    "B4_SUMO",
+    "B1_YASA"
+   ],
+   "first_flip": null,
+   "sumo_spindler_zero_cross": null,
+   "n_excerpt": 1
+  },
+  "C3-A1": {
+   "curves": {
+    "0.0": {
+     "YASA": 0.4857,
+     "SUMO": 0.6517
+    },
+    "0.5": {
+     "YASA": 0.4857,
+     "SUMO": 0.6353
+    },
+    "1.0": {
+     "YASA": 0.4857,
+     "SUMO": 0.6429
+    },
+    "2.0": {
+     "YASA": 0.4412,
+     "SUMO": 0.6259
+    },
+    "4.0": {
+     "YASA": 0.4242,
+     "SUMO": 0.5724
+    },
+    "8.0": {
+     "YASA": 0.3226,
+     "SUMO": 0.4348
+    },
+    "16.0": {
+     "YASA": 0.1429,
+     "SUMO": 0.2295
+    },
+    "32.0": {
+     "YASA": 0.0,
+     "SUMO": 0.0741
+    },
+    "64.0": {
+     "YASA": 0.0,
+     "SUMO": 0.0741
+    }
+   },
+   "orders": {
+    "0.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "0.50": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "1.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "2.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "4.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "8.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "16.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "32.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ],
+    "64.00": [
+     "B4_SUMO",
+     "B1_YASA"
+    ]
+   },
+   "order_at_0x": [
+    "B4_SUMO",
+    "B1_YASA"
+   ],
+   "first_flip": null,
+   "sumo_spindler_zero_cross": null,
+   "n_excerpt": 1
+  },
+  "CZ-A1": {
+   "curves": {},
+   "orders": {},
+   "order_at_0x": [],
+   "first_flip": null,
+   "sumo_spindler_zero_cross": null,
+   "n_excerpt": 0
+  }
+ }
+}

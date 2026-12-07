@@ -1,0 +1,286 @@
+{
+ "realref": {
+  "ALL": {
+   "n_excerpt": 8,
+   "f1_at_0x": {
+    "YASA": 0.418,
+    "Spindler": 0.569,
+    "SUMO": 0.579,
+    "OSPN": 0.534
+   },
+   "order_at_0x": [
+    "SUMO",
+    "Spindler",
+    "OSPN",
+    "YASA"
+   ],
+   "sumo_spindler_zero_cross": 0.290894976599147,
+   "first_flip": 0.5,
+   "f1_by_density": {
+    "0.0": {
+     "YASA": 0.418,
+     "Spindler": 0.569,
+     "SUMO": 0.579,
+     "OSPN": 0.534
+    },
+    "0.5": {
+     "YASA": 0.419,
+     "Spindler": 0.572,
+     "SUMO": 0.565,
+     "OSPN": 0.532
+    },
+    "1.0": {
+     "YASA": 0.42,
+     "Spindler": 0.573,
+     "SUMO": 0.552,
+     "OSPN": 0.531
+    },
+    "2.0": {
+     "YASA": 0.409,
+     "Spindler": 0.574,
+     "SUMO": 0.526,
+     "OSPN": 0.528
+    },
+    "4.0": {
+     "YASA": 0.382,
+     "Spindler": 0.576,
+     "SUMO": 0.484,
+     "OSPN": 0.527
+    },
+    "8.0": {
+     "YASA": 0.333,
+     "Spindler": 0.571,
+     "SUMO": 0.369,
+     "OSPN": 0.539
+    },
+    "16.0": {
+     "YASA": 0.244,
+     "Spindler": 0.556,
+     "SUMO": 0.236,
+     "OSPN": 0.555
+    },
+    "32.0": {
+     "YASA": 0.049,
+     "Spindler": 0.475,
+     "SUMO": 0.126,
+     "OSPN": 0.57
+    },
+    "64.0": {
+     "YASA": 0.011,
+     "Spindler": 0.326,
+     "SUMO": 0.055,
+     "OSPN": 0.571
+    }
+   },
+   "n_ref_at_0x": 1420
+  },
+  "C3-A1": {
+   "n_excerpt": 2,
+   "f1_at_0x": {
+    "YASA": 0.512,
+    "Spindler": 0.519,
+    "SUMO": 0.635,
+    "OSPN": 0.416
+   },
+   "order_at_0x": [
+    "SUMO",
+    "Spindler",
+    "YASA",
+    "OSPN"
+   ],
+   "sumo_spindler_zero_cross": 4.8483409490193905,
+   "first_flip": 8.0,
+   "f1_by_density": {
+    "0.0": {
+     "YASA": 0.512,
+     "Spindler": 0.519,
+     "SUMO": 0.635,
+     "OSPN": 0.416
+    },
+    "0.5": {
+     "YASA": 0.512,
+     "Spindler": 0.522,
+     "SUMO": 0.621,
+     "OSPN": 0.413
+    },
+    "1.0": {
+     "YASA": 0.512,
+     "Spindler": 0.529,
+     "SUMO": 0.627,
+     "OSPN": 0.412
+    },
+    "2.0": {
+     "YASA": 0.475,
+     "Spindler": 0.526,
+     "SUMO": 0.619,
+     "OSPN": 0.415
+    },
+    "4.0": {
+     "YASA": 0.462,
+     "Spindler": 0.552,
+     "SUMO": 0.573,
+     "OSPN": 0.409
+    },
+    "8.0": {
+     "YASA": 0.384,
+     "Spindler": 0.561,
+     "SUMO": 0.481,
+     "OSPN": 0.422
+    },
+    "16.0": {
+     "YASA": 0.242,
+     "Spindler": 0.576,
+     "SUMO": 0.314,
+     "OSPN": 0.452
+    },
+    "32.0": {
+     "YASA": 0.067,
+     "Spindler": 0.467,
+     "SUMO": 0.131,
+     "OSPN": 0.495
+    },
+    "64.0": {
+     "YASA": 0.0,
+     "Spindler": 0.515,
+     "SUMO": 0.068,
+     "OSPN": 0.554
+    }
+   },
+   "n_ref_at_0x": 228
+  },
+  "CZ-A1": {
+   "n_excerpt": 6,
+   "f1_at_0x": {
+    "YASA": 0.398,
+    "Spindler": 0.582,
+    "SUMO": 0.567,
+    "OSPN": 0.567
+   },
+   "order_at_0x": [
+    "Spindler",
+    "SUMO",
+    "OSPN",
+    "YASA"
+   ],
+   "sumo_spindler_zero_cross": null,
+   "first_flip": 0.5,
+   "f1_by_density": {
+    "0.0": {
+     "YASA": 0.398,
+     "Spindler": 0.582,
+     "SUMO": 0.567,
+     "OSPN": 0.567
+    },
+    "0.5": {
+     "YASA": 0.399,
+     "Spindler": 0.585,
+     "SUMO": 0.552,
+     "OSPN": 0.565
+    },
+    "1.0": {
+     "YASA": 0.4,
+     "Spindler": 0.584,
+     "SUMO": 0.536,
+     "OSPN": 0.564
+    },
+    "2.0": {
+     "YASA": 0.396,
+     "Spindler": 0.586,
+     "SUMO": 0.505,
+     "OSPN": 0.56
+    },
+    "4.0": {
+     "YASA": 0.366,
+     "Spindler": 0.582,
+     "SUMO": 0.463,
+     "OSPN": 0.56
+    },
+    "8.0": {
+     "YASA": 0.323,
+     "Spindler": 0.573,
+     "SUMO": 0.344,
+     "OSPN": 0.572
+    },
+    "16.0": {
+     "YASA": 0.244,
+     "Spindler": 0.551,
+     "SUMO": 0.22,
+     "OSPN": 0.583
+    },
+    "32.0": {
+     "YASA": 0.046,
+     "Spindler": 0.477,
+     "SUMO": 0.125,
+     "OSPN": 0.59
+    },
+    "64.0": {
+     "YASA": 0.013,
+     "Spindler": 0.282,
+     "SUMO": 0.052,
+     "OSPN": 0.576
+    }
+   },
+   "n_ref_at_0x": 1192
+  }
+ },
+ "sleepedf": {
+  "n_seg": 8,
+  "channel": "Fpz-Cz",
+  "relative_to_0x": {
+   "0.0": {
+    "YASA": 1.0,
+    "Spindler": 1.0,
+    "SUMO": 1.0,
+    "OSPN": 1.0
+   },
+   "0.5": {
+    "YASA": 0.975,
+    "Spindler": 0.97,
+    "SUMO": 0.934,
+    "OSPN": 1.003
+   },
+   "1.0": {
+    "YASA": 0.953,
+    "Spindler": 0.94,
+    "SUMO": 0.867,
+    "OSPN": 0.989
+   },
+   "2.0": {
+    "YASA": 0.914,
+    "Spindler": 0.885,
+    "SUMO": 0.778,
+    "OSPN": 0.975
+   },
+   "4.0": {
+    "YASA": 0.819,
+    "Spindler": 0.794,
+    "SUMO": 0.509,
+    "OSPN": 0.945
+   },
+   "8.0": {
+    "YASA": 0.652,
+    "Spindler": 0.653,
+    "SUMO": 0.327,
+    "OSPN": 0.864
+   },
+   "16.0": {
+    "YASA": 0.363,
+    "Spindler": 0.466,
+    "SUMO": 0.161,
+    "OSPN": 0.76
+   },
+   "32.0": {
+    "YASA": 0.045,
+    "Spindler": 0.311,
+    "SUMO": 0.061,
+    "OSPN": 0.619
+   },
+   "64.0": {
+    "YASA": 0.009,
+    "Spindler": 0.154,
+    "SUMO": 0.018,
+    "OSPN": 0.533
+   }
+  }
+ }
+}

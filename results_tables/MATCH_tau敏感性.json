@@ -1,0 +1,254 @@
+{
+ "win": [
+  0.0,
+  1000.0
+ ],
+ "n_ref": 355,
+ "taus": [
+  0.05,
+  0.075,
+  0.1,
+  0.15,
+  0.2,
+  0.3,
+  0.5,
+  0.75,
+  1.0,
+  1.25,
+  1.5,
+  1.75,
+  2.0
+ ],
+ "anchor": {
+  "B1_YASA": {
+   "n_det": 93,
+   "tp_det": 86.0,
+   "tp_ref": 86.0,
+   "precision": 0.9247311827956989,
+   "recall": 0.24225352112676057,
+   "f1": 0.3839285714285714
+  },
+  "B2_Spindler": {
+   "n_det": 431,
+   "tp_det": 230.0,
+   "tp_ref": 231.0,
+   "precision": 0.5336426914153132,
+   "recall": 0.6507042253521127,
+   "f1": 0.5863882435392994
+  },
+  "B4_SUMO": {
+   "n_det": 273,
+   "tp_det": 206.0,
+   "tp_ref": 205.0,
+   "precision": 0.7545787545787546,
+   "recall": 0.5774647887323944,
+   "f1": 0.6542468724582671
+  },
+  "B5_OSPN": {
+   "n_det": 864,
+   "tp_det": 328.0,
+   "tp_ref": 320.0,
+   "precision": 0.37962962962962965,
+   "recall": 0.9014084507042254,
+   "f1": 0.5342563371678714
+  }
+ },
+ "champion_counts": {
+  "SUMO": 13
+ },
+ "sumo_first_n": 13,
+ "n_tau": 13,
+ "f1_range_by_arm": {
+  "B1_YASA": {
+   "min": 0.10267857142857141,
+   "max": 0.38839285714285715,
+   "at_min_tau": 0.10267857142857141,
+   "at_max_tau": 0.38839285714285715,
+   "hit_anchor": 0.3839285714285714,
+   "span": 0.28571428571428575
+  },
+  "B2_Spindler": {
+   "min": 0.033078880407124686,
+   "max": 0.5877862595419848,
+   "at_min_tau": 0.033078880407124686,
+   "at_max_tau": 0.5877862595419848,
+   "hit_anchor": 0.5863882435392994,
+   "span": 0.5547073791348601
+  },
+  "B4_SUMO": {
+   "min": 0.17197452229299362,
+   "max": 0.6592356687898089,
+   "at_min_tau": 0.17197452229299362,
+   "at_max_tau": 0.6592356687898089,
+   "hit_anchor": 0.6542468724582671,
+   "span": 0.4872611464968153
+  },
+  "B5_OSPN": {
+   "min": 0.06398687448728467,
+   "max": 0.5299425758818703,
+   "at_min_tau": 0.06398687448728467,
+   "at_max_tau": 0.5299425758818703,
+   "hit_anchor": 0.5342563371678714,
+   "span": 0.46595570139458564
+  }
+ },
+ "ranking_by_tau": [
+  {
+   "tau": 0.05,
+   "f1_B1_YASA": 0.10267857142857141,
+   "f1_B2_Spindler": 0.033078880407124686,
+   "f1_B4_SUMO": 0.17197452229299362,
+   "f1_B5_OSPN": 0.06398687448728467,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 2,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 4,
+   "order": "SUMO > YASA > OpenSpindleNet > Spindler"
+  },
+  {
+   "tau": 0.075,
+   "f1_B1_YASA": 0.12946428571428573,
+   "f1_B2_Spindler": 0.05597964376590331,
+   "f1_B4_SUMO": 0.267515923566879,
+   "f1_B5_OSPN": 0.09351927809680066,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 2,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 4,
+   "order": "SUMO > YASA > OpenSpindleNet > Spindler"
+  },
+  {
+   "tau": 0.1,
+   "f1_B1_YASA": 0.15625,
+   "f1_B2_Spindler": 0.09414758269720101,
+   "f1_B4_SUMO": 0.33439490445859876,
+   "f1_B5_OSPN": 0.13781788351107463,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 2,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 4,
+   "order": "SUMO > YASA > OpenSpindleNet > Spindler"
+  },
+  {
+   "tau": 0.15,
+   "f1_B1_YASA": 0.2544642857142857,
+   "f1_B2_Spindler": 0.15012722646310434,
+   "f1_B4_SUMO": 0.4458598726114649,
+   "f1_B5_OSPN": 0.2050861361771944,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 2,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 4,
+   "order": "SUMO > YASA > OpenSpindleNet > Spindler"
+  },
+  {
+   "tau": 0.2,
+   "f1_B1_YASA": 0.29910714285714285,
+   "f1_B2_Spindler": 0.22900763358778625,
+   "f1_B4_SUMO": 0.5031847133757962,
+   "f1_B5_OSPN": 0.2838392124692371,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 2,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 4,
+   "order": "SUMO > YASA > OpenSpindleNet > Spindler"
+  },
+  {
+   "tau": 0.3,
+   "f1_B1_YASA": 0.33928571428571425,
+   "f1_B2_Spindler": 0.35114503816793896,
+   "f1_B4_SUMO": 0.5668789808917196,
+   "f1_B5_OSPN": 0.39540607054963084,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 4,
+   "rank_B5_OSPN": 2,
+   "rank_B2_Spindler": 3,
+   "order": "SUMO > OpenSpindleNet > Spindler > YASA"
+  },
+  {
+   "tau": 0.5,
+   "f1_B1_YASA": 0.37053571428571425,
+   "f1_B2_Spindler": 0.5267175572519084,
+   "f1_B4_SUMO": 0.6273885350318471,
+   "f1_B5_OSPN": 0.5020508613617719,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 4,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 2,
+   "order": "SUMO > Spindler > OpenSpindleNet > YASA"
+  },
+  {
+   "tau": 0.75,
+   "f1_B1_YASA": 0.3839285714285714,
+   "f1_B2_Spindler": 0.5750636132315522,
+   "f1_B4_SUMO": 0.6496815286624203,
+   "f1_B5_OSPN": 0.5200984413453651,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 4,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 2,
+   "order": "SUMO > Spindler > OpenSpindleNet > YASA"
+  },
+  {
+   "tau": 1.0,
+   "f1_B1_YASA": 0.3839285714285714,
+   "f1_B2_Spindler": 0.5826972010178118,
+   "f1_B4_SUMO": 0.6528662420382165,
+   "f1_B5_OSPN": 0.5266611977030352,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 4,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 2,
+   "order": "SUMO > Spindler > OpenSpindleNet > YASA"
+  },
+  {
+   "tau": 1.25,
+   "f1_B1_YASA": 0.3839285714285714,
+   "f1_B2_Spindler": 0.5852417302798982,
+   "f1_B4_SUMO": 0.6528662420382165,
+   "f1_B5_OSPN": 0.5283018867924528,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 4,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 2,
+   "order": "SUMO > Spindler > OpenSpindleNet > YASA"
+  },
+  {
+   "tau": 1.5,
+   "f1_B1_YASA": 0.3839285714285714,
+   "f1_B2_Spindler": 0.5877862595419848,
+   "f1_B4_SUMO": 0.6560509554140127,
+   "f1_B5_OSPN": 0.5299425758818703,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 4,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 2,
+   "order": "SUMO > Spindler > OpenSpindleNet > YASA"
+  },
+  {
+   "tau": 1.75,
+   "f1_B1_YASA": 0.3839285714285714,
+   "f1_B2_Spindler": 0.5877862595419848,
+   "f1_B4_SUMO": 0.6560509554140127,
+   "f1_B5_OSPN": 0.5299425758818703,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 4,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 2,
+   "order": "SUMO > Spindler > OpenSpindleNet > YASA"
+  },
+  {
+   "tau": 2.0,
+   "f1_B1_YASA": 0.38839285714285715,
+   "f1_B2_Spindler": 0.5877862595419848,
+   "f1_B4_SUMO": 0.6592356687898089,
+   "f1_B5_OSPN": 0.5299425758818703,
+   "rank_B4_SUMO": 1,
+   "rank_B1_YASA": 4,
+   "rank_B5_OSPN": 3,
+   "rank_B2_Spindler": 2,
+   "order": "SUMO > Spindler > OpenSpindleNet > YASA"
+  }
+ ],
+ "data_source": "四臂官方脚本检测函数（非 _detcache）；逐臂 n_det/tp 与主表断言一致"
+}
